@@ -144,9 +144,6 @@ a:hover, a:focus-visible { color: var(--brass); }
 .track__links a { display: block; width: 24px; height: 24px; color: var(--ash); transition: color .2s; }
 .track__links a:hover, .track__links a:focus-visible { color: var(--brass); }
 .track__links svg { width: 100%; height: 100%; display: block; }
-.available { margin-top: 48px; padding: 40px 24px; border: 1px solid var(--line); display: flex; flex-direction: column; align-items: center; gap: 20px; text-align: center; }
-.available__label { font-family: var(--display); font-size: 24px; }
-.available__links { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px 32px; font-size: 13px; letter-spacing: .14em; text-transform: uppercase; }
 
 /* Shows */
 .shows { list-style: none; max-width: 760px; margin: 0 auto; padding: 0; border-top: 1px solid var(--line); }
