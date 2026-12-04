@@ -4,1300 +4,346 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta content="ie=edge" http-equiv="x-ua-compatible">
-    <!-- .......... Title .......... -->
     <title>Chirality</title>
-    <!-- .......... End Title .......... -->
-    <!-- .......... Fonts and Extras .......... -->
+    <meta name="description" content="Chirality — Progressive-Rock, Carnatic, Grunge. A Ragav Project.">
+    <meta property="og:title" content="Chirality">
+    <meta property="og:description" content="Progressive-Rock · Carnatic · Grunge. A Ragav Project.">
+    <meta property="og:image" content="https://chirality.band/img/web/hero.jpg">
+    <meta property="og:url" content="https://chirality.band">
+    <meta name="theme-color" content="#0B0B0C">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="stylesheet"
-        href="https://fonts.googleapis.com/css?family=Montserrat:400,700%7cOverpass+Mono:700&display=swap">
-    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v6.6.0/css/all.css">
-    <!-- .......... End Fonts and Extras .......... -->
-    <!-- .......... Styles .......... -->
-    <link rel="stylesheet" href="css/uikit.min.css">
-    <link rel="stylesheet" href="css/styles.css">
-    <!-- .......... End Styles .......... -->
-    <!-- .......... Favicons .......... -->
+        href="https://fonts.googleapis.com/css2?family=Grenze+Gotisch:wght@100&family=Inter:wght@100&family=JetBrains+Mono:wght@100&display=swap">
+    <link rel="stylesheet" href="css/site.css?v=10">
+
     <link rel="apple-touch-icon" sizes="180x180" href="img/favicons/apple-touch-icon.png">
     <link rel="icon" type="image/png" sizes="32x32" href="img/favicons/favicon-32x32.png">
     <link rel="icon" type="image/png" sizes="16x16" href="img/favicons/favicon-16x16.png">
     <link rel="manifest" href="img/favicons/site.webmanifest">
-    <link rel="mask-icon" href="img/favicons/safari-pinned-tab.svg" color="#5bbad5">
-    <meta name="msapplication-TileColor" content="#da532c">
-    <meta name="theme-color" content="#ffffff">
+    <link rel="mask-icon" href="img/favicons/safari-pinned-tab.svg" color="#C9973F">
     <link rel="shortcut icon" href="img/favicons/favicon.ico">
     <meta name="msapplication-config" content="img/favicons/browserconfig.xml">
-    <!-- .......... End Favicons .......... -->
 </head>
 
-<body class="loading">
-    <!-- .......... Preloader .......... -->
-    <div class="js-preloader preloader"></div>
-    <!-- .......... End Preloader .......... -->
-    <!-- .......... Fixed Top Panel Start .......... -->
-    <header class="panel js-panel">
-        <div class="container--panel uk-container uk-height-1-1">
-            <div class="uk-flex uk-flex-middle uk-height-1-1" data-uk-grid>
-                <div class="uk-width-1-3 uk-width-1-6@m">
-                    <div class="logo logo--panel uk-visible@m">
-                        <a href="#intro" data-uk-scroll>
-                            <!-- .......... Logo .......... -->
-                            <!--<img src="img/logo.png" alt="">-->
-                            <!-- .......... End Logo .......... --></a>
-                    </div>
-                    <div class="logo logo--panel uk-hidden@m">
-                        <a href="#intro" data-uk-scroll>
-                            <!-- .......... Mobile Version Logo .......... -->
-                            <!-- <img src="img/logo.png" alt="" width="20%" height="20%"> -->
-                            <!-- .......... End Mobile Version Logo .......... --></a>
-                    </div>
-                </div>
-                <div class="uk-width-2-3 uk-visible@m">
-                    <!-- .......... Navigation .......... -->
-                    <ul class="nav nav--panel js-scrollspy-nav uk-flex uk-flex-wrap">
-                        <li>
-                            <a href="#about_us">About</a>
-                        </li>
-                        <li>
-                            <a href="#music">Music</a>
-                        </li>
-                        <!--<li>
-                            <a href="#members">Members</a>
-                        </li>-->
-                        <li>
-                            <a href="#shows">Shows</a>
-                        </li>
-                        <li>
-                            <a href="#video">Video</a>
-                        </li>
-                        <li>
-                            <a href="#contacts">Contacts</a>
-                        </li>
-                    </ul>
-                    <!-- .......... End Navigation .......... -->
-                </div>
-                <div class="uk-width-1-3 uk-width-1-6@m">
-                    <!-- .......... Player Controls .......... -->
-                    <div style="display:none">
-                        <div class="panel__player">
-                            <audio class="js-audio" preload="metadata"></audio>
-                            <button type="button" class="icon icon--play-pause icon--play js-panel-play"></button>
-                            <a class="mejs__horizontal-volume-slider js-panel-volume">
-                                <div class="mejs__horizontal-volume-total">
-                                    <div class="mejs__horizontal-volume-current"></div>
-                                </div>
-                            </a>
-                        </div>
-                    </div>
-                    <!-- .......... End Player Controls .......... -->
-                </div>
-                <div class="uk-width-1-3 uk-hidden@m uk-text-right">
-                    <!-- .......... Navigation Toggle .......... -->
-                    <a href="#" data-uk-toggle="target: #offcanvas-nav">Menu</a>
-                    <!-- .......... End Navigation Toggle .......... -->
-                </div>
-            </div>
-        </div>
-    </header>
-    <!-- .......... End Fixed Top Panel .......... -->
-    <div id="offcanvas-nav" data-uk-offcanvas="flip: true; mode: push; overlay: true">
-        <div class="uk-offcanvas-bar">
-            <button class="modal__close uk-offcanvas-close" type="button" data-uk-close></button>
-            <!-- .......... Navigation .......... -->
-            <ul class="nav nav--offcanvas js-scrollspy-nav js-offcanvas-nav uk-flex">
-                <li>
-                    <a href="#about_us">About</a>
-                </li>
-                <!--<li>
-                    <a href="#members">Members</a>
-                </li>-->
-                <li>
-                    <a href="#music">Music</a>
-                </li>
-                <li>
-                    <a href="#shows">Shows</a>
-                </li>
-                <li>
-                    <a href="#video">Video</a>
-                </li>
-                <!-- <li><a href="#news">News</a></li> -->
-                <li>
-                    <a href="#contacts">Contacts</a>
-                </li>
-            </ul>
-            <!-- .......... End Navigation .......... -->
-        </div>
-    </div>
-    <!-- .......... Intro Section Start .......... -->
-    <section class="intro uk-margin-large-bottom">
-        <div class="uk-container uk-container-large">
-            <div class="uk-grid-collapse" data-uk-grid>
-                <div class="intro__sidebar uk-width-1-4@m uk-visible@m uk-position-relative">
-                    <div class="logo logo--intro">
-                        <!-- .......... Logo .......... -->
-                        <img src="img/logo/name-logo.png" alt="">
+<body>
+    <!-- Ornament artwork, reused below with <use> -->
+    <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+        <symbol id="orn-divider" viewBox="0 0 640 48">
+            <g fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round">
+                <path d="M320 10 L330 24 L320 38 L310 24 Z" />
+                <path d="M320 17 L325 24 L320 31 L315 24 Z" fill="currentColor" />
+                <g id="orn-half">
+                    <path d="M332 24 C352 24 360 11 378 11 C392 11 396 26 386 30 C378 33 371 24 380 21" />
+                    <path d="M332 24 C372 26 400 31 430 27 C448 24 452 14 464 14 C475 14 477 25 468 27 C462 28 459 21 465 20" />
+                    <path d="M398 28 C404 37 416 41 424 37 C430 34 427 27 421 30" />
+                    <path d="M432 27 C470 31 520 26 560 24 L600 24" />
+                    <circle cx="610" cy="24" r="2.4" fill="currentColor" />
+                    <circle cx="352" cy="34" r="1.6" fill="currentColor" />
+                </g>
+                <use href="#orn-half" transform="translate(640 0) scale(-1 1)" />
+            </g>
+        </symbol>
+        <symbol id="orn-corner" viewBox="0 0 72 72">
+            <g fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round">
+                <path d="M4 68 L4 28 C4 14 14 4 28 4 L68 4" />
+                <path d="M12 58 L12 32 C12 20 20 12 32 12 L58 12" />
+                <path d="M28 4 C28 16 36 22 44 18 C50 15 48 8 42 9 C38 10 38 15 42 15" />
+                <path d="M4 28 C16 28 22 36 18 44 C15 50 8 48 9 42 C10 38 15 38 15 42" />
+                <circle cx="21" cy="21" r="2.6" fill="currentColor" />
+            </g>
+        </symbol>
+        <symbol id="icon-ext" viewBox="0 0 24 24">
+            <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M14 4h6v6" /><path d="M20 4l-9 9" /><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5" />
+            </g>
+        </symbol>
+        <symbol id="icon-play" viewBox="0 0 24 24">
+            <path d="M7 4l13 8-13 8z" fill="currentColor" />
+        </symbol>
+    </svg>
 
-                        <!-- .......... End Logo .......... -->
-                    </div>
-                    <!-- .......... Navigation .......... -->
-                    <ul class="nav nav--intro uk-list js-scrollspy-nav">
-                        <li>
-                            <a href="#about_us">About</a>
-                        </li>
-                        <!--<li>
-                            <a href="#members">Members</a>
-                        </li>-->
-                        <li>
-                            <a href="#music">Music</a>
-                        </li>
-                        <li>
-                            <a href="#shows">Shows</a>
-                        </li>
-                        <li>
-                            <a href="#video">Video</a>
-                        </li>
-                        <!-- <li><a href="#news">News</a></li> -->
-                        <li>
-                            <a href="#contacts">Contacts</a>
-                        </li>
-                    </ul>
-                    <!-- .......... End Navigation .......... -->
-                    <!-- .......... Social Media .......... -->
-                    <div class="social__wrapper">
-                        <div class="social social--intro">
-                            <h6 class="uk-h4 social__title c-dark--4">Socials & Links</h6>
-                            <ul class="social__list uk-list uk-align-center">
-                                <li>
-                                    <a href="https://www.instagram.com/chirality.band/" target="_blank">
-                                        <span class="fab fa-instagram"></span>
-                                    </a>
-                                </li>
-                                <li>
-                                    <a href="https://open.spotify.com/artist/3ssz6wQFAbbyt5ivcaFuId" target="_blank">
-                                        <span class="fab fa-spotify"></span>
-                                    </a>
-                                </li>
-                                <li>
-                                    <a href="https://www.youtube.com/@ragav.venkatesan" target="_blank">
-                                        <span class="fab fa-youtube"></span>
-                                    </a>
-                                </li>
-                                <!-- <li><a href="#" target="_blank"><span class="fab fa-twitter"></span></a></li> -->
-                            </ul>
-                        </div>
-                    </div>
-                    <!-- .......... End Social Media .......... -->
+    <header class="site-header">
+        <nav aria-label="Main">
+            <a class="wordmark" href="#top" aria-label="Chirality home"><img src="img/web/wordmark.png" alt="Chirality" width="150" height="38"></a>
+            <div class="nav-links">
+                <a href="#about">About</a>
+                <a href="#music">Music</a>
+                <a href="#shows">Shows</a>
+                <a href="#live">Live</a>
+                <a href="#contacts">Contacts</a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero -->
+        <section id="top" class="hero frame lg">
+            <div class="hero__bg" aria-hidden="true"></div>
+            <div class="hero__shade" aria-hidden="true"></div>
+            <svg class="corner tl" aria-hidden="true"><use href="#orn-corner" /></svg>
+            <svg class="corner tr" aria-hidden="true"><use href="#orn-corner" /></svg>
+            <svg class="corner br" aria-hidden="true"><use href="#orn-corner" /></svg>
+            <svg class="corner bl" aria-hidden="true"><use href="#orn-corner" /></svg>
+            <div class="hero__inner">
+                <h1 style="margin:0"><img class="hero__mandala" src="img/web/mandala.png" alt="Chirality" width="691" height="593"></h1>
+                <svg class="ornament divider" viewBox="0 0 640 48" aria-hidden="true"><use href="#orn-divider" /></svg>
+                <p class="byline"><span>A</span><img src="img/web/ragav-logo.png" alt="Ragav" width="700" height="320"><span>Project</span></p>
+            </div>
+        </section>
+
+        <!-- About -->
+        <section id="about" class="about">
+            <img class="about__watermark" src="img/web/mandala.png" alt="" aria-hidden="true">
+            <div class="wrap">
+                <div class="about__photo frame">
+                    <img src="img/web/about.jpg" alt="Ragav Venkatesan singing on stage" width="1600" height="1067" loading="lazy">
+                    <svg class="corner tl" aria-hidden="true"><use href="#orn-corner" /></svg>
+                    <svg class="corner tr" aria-hidden="true"><use href="#orn-corner" /></svg>
+                    <svg class="corner br" aria-hidden="true"><use href="#orn-corner" /></svg>
+                    <svg class="corner bl" aria-hidden="true"><use href="#orn-corner" /></svg>
                 </div>
-                <div class="uk-width-3-4@m">
-                    <div class="slider slider--intro uk-position-relative" data-uk-slideshow="animation: push">
-                        <!-- .......... Slider .......... -->
-                        <ul class="slider__items uk-slideshow-items">
-                            <li>
-                                <!-- This is the main slider -->
-                                <div class="slider__screen">
-                                    <div
-                                        class="uk-position-cover uk-animation-kenburns uk-animation-reverse uk-transform-origin-center">
-                                        <img class="slider__image" src="img/photos/main-slider-img-1.jpg" alt=""
-                                            data-uk-cover>
-                                    </div>
-                                    <div class="slider__inner uk-position-top">
-                                        <!-- .......... Latest Events .......... -->
-                                        <div data-uk-slideshow-parallax="scale: 1,1,0.8">
-                                            <h3 class="events__title uk-h3 c-light">
-                                                <span>Latest Release.</span>
-                                            </h3>
-                                            <h2 class="events__title uk-h2 c-light">
-                                                <span>Let Go</span>
-                                            </h2>
-                                            <p>
-                                                <a href="#" data-uk-toggle="target: #article-let-go-release"
-                                                    class="btn btn--more">
-                                                    Info and Links
-                                                    <span class="icon icon--dots"></span>
-                                                </a>
-                                            </p>
-                                        </div>
-                                        <!-- .......... End Latest Events .......... -->
-                                    </div>
-                                </div>
-                            </li>
-                            <li>
-                                <div class="slider__screen">
-                                    <div
-                                        class="uk-position-cover uk-animation-kenburns uk-animation-reverse uk-transform-origin-center">
-                                        <img class="slider__image" src="img/photos/main-slider-img-2.jpg" alt=""
-                                            data-uk-cover>
-                                    </div>
-                                    <div class="slider__inner uk-position-top">
-                                        <div data-uk-slideshow-parallax="scale: 1,1,0.8">
-                                            <h3 class="events__title uk-h3 c-light">
-                                                <span>Previous Release.</span>
-                                            </h3>
-                                            <h2 class="events__title uk-h2 c-light">
-                                                <span>Keg of Glory</span>
-                                            </h2>
-                                            <p>
-                                                <a href="#" data-uk-toggle="target: #article-keg-of-glory-release"
-                                                    class="btn btn--more">
-                                                    Info and Links
-                                                    <span class="icon icon--dots"></span>
-                                                </a>
-                                            </p>
-                                        </div>
-                                    </div>
-                                </div>
-                            </li>
-                        </ul>
-                        <!-- .......... Slider Controls .......... -->
-                        <a class="slider__control" href="#" data-uk-slidenav-next data-uk-slideshow-item="next"></a>
-                        <!-- .......... End Slider Controls .......... -->
-                        <!-- .......... Slider Navigation .......... -->
-                        <ul class="js-slider-intro-nav uk-slideshow-nav uk-dotnav uk-flex-column uk-flex-center"></ul>
-                        <!-- .......... End Slider Navigation .......... -->
-                        <!-- .......... End Slider .......... -->
-                    </div>
-                    <div class="events events--intro uk-position-relative uk-visible@l">
-                        <div class="events__grid--intro uk-child-width-1-4 uk-grid-small" data-uk-grid>
-                            <div class="events__title__wrap">
-                                <!-- <h3 class="events__title uk-h3 c-dark--4">Upcoming Shows</h3> -->
-                            </div>
-                            <!-- .......... Latest Events .......... -->
-                            <!--
-                            <div>
-                                <a href="#shows" data-uk-scroll="offset: 80">
-                                    <div class="events__block bg-dark--1 uk-grid-collapse" data-uk-grid>
-                                        <div class="events__date uk-width-auto">
-                                            <span class="events__day">1</span>
-                                            <span class="events__month">May</span>
-                                            <span class="events__year">2025</span>
-                                        </div>
-                                        <div class="events__location uk-width-expand">
-                                            <span class="events__place">Chop Suey</span>
-                                            <span class="events__club">Seattle, WA</span>
-                                        </div>
-                                    </div>
-                                </a>
-                            </div>
-                            -->
-                            <!-- .......... End Latest Events .......... -->
+                <div class="about__text">
+                    <h2>Chirality</h2>
+                    <h3>About</h3>
+                    <svg class="ornament divider" viewBox="0 0 640 48" aria-hidden="true"><use href="#orn-divider" /></svg>
+                    <p>
+                        Chirality was born from a deep and untapped well of creative ideation discovered by founder
+                        and lead guitarist, Ragav Venkatesan. Initially taking the shape of <i>The Ragav Project</i>—,
+                        Chirality was an outlet for his introspective musings—Ragav's unique prespectives as an
+                        immigrant thriving in a new cultural landscape led to the foundation of a new experimental
+                        journey with a rarely encountered blend of musical textures.
+                    </p>
+                    <p>
+                        The name <i>Chirality</i> is a scientific term referring to the “handedness” or asymmetrical
+                        properties of an object's mirror image. The music of Chirality embodies this concept through
+                        its east-meets-west fusion of musical philosophies. This unconventional blend creates a powerful
+                        gravitational pull, drawing in a diverse audience from various musical backgrounds—ranging from
+                        an untapped community of immigrant metalheads raised on
+                        <a target="_blank" rel="noopener" href="https://open.spotify.com/artist/2dJEdZ3JefqNjAz9KH3qnK">Motherjane</a>
+                        and
+                        <a target="_blank" rel="noopener" href="https://open.spotify.com/artist/29z5chNteRELh8vVAnKind">Avial</a>
+                        to a rising wave of local Seattle listeners shaped by
+                        <a target="_blank" rel="noopener" href="https://open.spotify.com/artist/64tNsm6TnZe2zpcMVMOoHL">Alice in Chains</a>
+                        and
+                        <a target="_blank" rel="noopener" href="https://open.spotify.com/artist/5NXHXK6hOCotCF8lvGM1I0">Porcupine Tree</a>.
+                    </p>
+                    <dl class="facts">
+                        <div>
+                            <dt>Genre</dt>
+                            <dd>Progressive-Rock<br>Carnatic<br>Grunge</dd>
                         </div>
-                    </div>
+                        <div>
+                            <dt>Similar Acts</dt>
+                            <dd>Opeth<br>Porcupine Tree<br>Motherjane</dd>
+                        </div>
+                    </dl>
+                    <dl class="facts facts--radio">
+                        <dt>Radio Plays</dt>
+                        <dd>Local Roots North West; PDX Radio Project - 99.1 FM<br>NW Orbit; Space - 101.1 FM<br>KISW; Loud &amp; Local - 99.9 FM</dd>
+                    </dl>
                 </div>
             </div>
-        </div>
-    </section>
-    <!-- .......... End Intro Section .......... -->
-    <!-- .......... About Us Section .......... -->
-    <section id="about_us" class="about uk-section"
-        data-uk-scrollspy="cls:uk-animation-fade; offset-top: 80px; delay: 300">
-        <div class="uk-container uk-container-large">
-            <div class="about__grid uk-grid-collapse uk-flex" data-uk-grid>
-                <div class="uk-width-1-2@s">
-                    <div class="about__info">
-                        <h2 class="uk-h2">
-                            Chirality
-                        </h2>
-                        <h4>
-                            About
-                        </h4>
-                        <p>
-                            Chirality was born from a deep and untapped well of creative ideation discovered by founder
-                            and lead guitarist, Ragav Venkatesan. Initially taking the shape of <i>The Ragav
-                            Project</i>—, Chirality was an outlet for his introspective musings—Ragav&#39;s unique prespectives
-                            as an immigrant thriving in a new cultural landscape led to the foundation of a new
-                            experimental journey with a rarely encountered blend of musical textures.
-                        </p>
-                        <p>
-                            The name <i>Chirality</i> is a scientific term referring to the “handedness” or asymmetrical
-                            properties of an object&#39;s mirror image. The music of Chirality embodies this concept through its
-                            east-meets-west fusion of musical philosophies. This unconventional blend creates a powerful
-                            gravitational pull, drawing in a diverse audience from various musical backgrounds—ranging
-                            from an untapped community of immigrant metalheads raised on
-                            <a target="_blank"
-                                href="https://open.spotify.com/artist/2dJEdZ3JefqNjAz9KH3qnK">Motherjane</a>
-                            and <a target="_blank"
-                                href="https://open.spotify.com/artist/29z5chNteRELh8vVAnKind">Avial</a>
-                            to a rising wave of local Seattle listeners shaped by
-                            <a target="_blank"
-                                href="https://open.spotify.com/artist/64tNsm6TnZe2zpcMVMOoHL?autoplay=true">
-                                Alice in Chains</a>
-                            and
-                            <a target="_blank"
-                                href="https://open.spotify.com/artist/5NXHXK6hOCotCF8lvGM1I0?autoplay=true">
-                                Porcupine Tree</a>.
-                        </p>
-                        <p>
-                        <table>
-                            <tr>
-                                <td>Genre</td>
-                                <td>
-                                    <ul>
-                                        <li>Progressive-Rock</li>
-                                        <li>Carnatic</li>
-                                        <li>Grunge</li>
-                                    </ul>
-                                </td>
-                            </tr>
-                            <tr>
-                                <td>Similar Acts</td>
-                                <td>
-                                    <ul>
-                                        <li>Opeth</li>
-                                        <li>Porcupine Tree</li>
-                                        <li>Motherjane</li>
-                                    </ul>
-                                </td>
-                            </tr>
-                        </table>
-                        </p>
-                        <p>
-                        <table>
-                            <tr>
-                                <td>Radio Plays</td>
-                                <td>
-                                    <ul>
-                                        <li>Local Roots North West; PDX Radio Project - 99.1 FM</li>
-                                        <li>NW Orbit; Space - 101.1 FM</li>
-                                        <li>KISW; Loud & Local - 99.9 FM</li>
-                                    </ul>
-                                </td>
-                            </tr>
-                        </table>
-                        </p>
+        </section>
+
+        <!-- Music -->
+        <section id="music" class="band">
+            <div class="wrap">
+                <div class="section-head">
+                    <h2>Music</h2>
+                    <svg class="ornament divider" viewBox="0 0 640 48" aria-hidden="true"><use href="#orn-divider" /></svg>
+                </div>
+
+                <div class="frame">
+                    <svg class="corner tl" aria-hidden="true"><use href="#orn-corner" /></svg>
+                    <svg class="corner tr" aria-hidden="true"><use href="#orn-corner" /></svg>
+                    <svg class="corner br" aria-hidden="true"><use href="#orn-corner" /></svg>
+                    <svg class="corner bl" aria-hidden="true"><use href="#orn-corner" /></svg>
+                    <div class="tracks">
+                        <ol class="tracks__list" tabindex="0" aria-label="Songs">
+                            <li class="track"><span class="track__n">01</span><div class="track__player" data-uri="spotify:track:3Bo68aod6IzBrKFqG8H26w"><a class="track__fallback" href="https://open.spotify.com/track/3Bo68aod6IzBrKFqG8H26w" target="_blank" rel="noopener">Homefree</a></div></li>
+                            <li class="track"><span class="track__n">02</span><div class="track__player" data-uri="spotify:track:5byhT4aH0h7UDya3NLqXpe"><a class="track__fallback" href="https://open.spotify.com/track/5byhT4aH0h7UDya3NLqXpe" target="_blank" rel="noopener">Dual States of Existence</a></div></li>
+                            <li class="track"><span class="track__n">03</span><div class="track__player" data-uri="spotify:track:4LvVA6yFwpMGp5W0Ic2izV"><a class="track__fallback" href="https://open.spotify.com/track/4LvVA6yFwpMGp5W0Ic2izV" target="_blank" rel="noopener">Keg of Glory</a></div></li>
+                            <li class="track"><span class="track__n">04</span><div class="track__player" data-uri="spotify:track:2iEjpQf3bigrhEmjRA6NyD"><a class="track__fallback" href="https://open.spotify.com/track/2iEjpQf3bigrhEmjRA6NyD" target="_blank" rel="noopener">Shambo</a></div></li>
+                            <li class="track"><span class="track__n">05</span><div class="track__player" data-uri="spotify:track:4tzY3wMOU4PuVFlXJ4HOmF"><a class="track__fallback" href="https://open.spotify.com/track/4tzY3wMOU4PuVFlXJ4HOmF" target="_blank" rel="noopener">Let Go</a></div></li>
+                            <li class="track"><span class="track__n">06</span><div class="track__player" data-uri="spotify:track:668fekVkZykJ0V8wq3JVrw"><a class="track__fallback" href="https://open.spotify.com/track/668fekVkZykJ0V8wq3JVrw" target="_blank" rel="noopener">Runaway Lover</a></div></li>
+                            <li class="track"><span class="track__n">07</span><div class="track__player" data-uri="spotify:track:3UarFzOnZjOZD4sNnrrLm1"><a class="track__fallback" href="https://open.spotify.com/track/3UarFzOnZjOZD4sNnrrLm1" target="_blank" rel="noopener">Again</a></div></li>
+                        </ol>
                     </div>
                 </div>
-                <div class="uk-width-1-2@s uk-flex-first@s">
-                    <img class="about__photo" src="img/photos/about_us_3.jpg" data-src="img/photos/about_us_3.jpg"
-                        alt="" data-uk-img>
-                    <img class="about__photo" src="img/photos/about_us_1.jpg" data-src="img/photos/about_us_1.jpg"
-                        alt="" data-uk-img>
-                </div>
-            </div>
-        </div>
-    </section>
-    <!-- .......... End About Us Section .......... -->
-    <!-- .......... Music Section .......... -->
-    <section id="music" class="music uk-section"
-        data-uk-scrollspy="cls:uk-animation-fade; offset-top: 80px; delay: 300">
-        <div class="container--min uk-container">
-            <h2 class="uk-h2">Music</h2>
-            <div class="uk-child-width-1-1  uk-width-1-1@m" data-uk-grid>
-                <div class="playlist__wrap">
-                    <div class="uk-switcher">
-                        <!-- .......... Album Tracks .......... -->
-                        <div class="playlist bg-dark--1 uk-active">
-                            <div class="albums albums--playlist albums__item">
-                                <iframe data-testid="embed-iframe" style="border-radius:12px"
-                                    src="https://open.spotify.com/embed/artist/3ssz6wQFAbbyt5ivcaFuId?utm_source=generator"
-                                    width="100%" height="352" frameBorder="0" allowfullscreen=""
-                                    allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
-                                    loading="lazy"></iframe>
-                                <div class="albums__buy uk-visible@s">
-                                    <h6 class="albums__buy_title uk-h6">Available on</h6>
-                                    <div class="albums__buy_buttons">
-                                        <a href="https://music.youtube.com/channel/UCdhLEHmdKfr_9IdVcWtnvIg"
-                                            target="_blank">
-                                            <span class="fab fa-youtube"></span>
-                                        </a>
-                                        <a href="https://open.spotify.com/artist/3ssz6wQFAbbyt5ivcaFuId?si=YykM4GmFTxufmD0P7UL17w&nd=1&dlsi=763caec0a45a4794"
-                                            target="_blank">
-                                            <span class="fab fa-spotify"></span>
-                                        </a>
-                                        <a href="https://music.amazon.com/artists/B0CBJCDHXZ/ragav-venkatesan"
-                                            target="_blank">
-                                            <span class="fab fa-amazon"></span>
-                                        </a>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                        <!-- .......... End Album Tracks .......... -->
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-    <!-- .......... End Music Section .......... -->
-    <!-- .......... Meet Team Section .......... -->
-    <div style="display:none">
-        <section id="members" class="team uk-section uk-overflow-hidden"
-            data-uk-scrollspy="cls:uk-animation-fade; offset-top: 80px; delay: 300">
-            <div class="container--min uk-container uk-position-relative">
-                <h3 class="team__title uk-h3">
-                    <span class="team__title_inner">Members</span>
-                </h3>
-                <div class="team__members uk-flex uk-flex-center" data-uk-grid
-                    data-uk-scrollspy="cls:uk-animation-fade; target: .team__member__wrap; delay: 300">
-                    <div class="team__member__wrap uk-width-1-2 uk-width-1-3@m">
-                        <a class="team__member" data-uk-toggle="target: #ragav">
-                            <div class="cover__photo uk-background-cover uk-transition-toggle"
-                                data-src="img/team/covers/ragav-2.jpg" data-uk-img>
-                                <span class="cover__link boxshadow icon icon--dots uk-transition-scale-up"></span>
-                            </div>
-                            <span class="team__name">Ragav Venkatesan</span>
-                            <span class="team__vocation">Lead Vocal, Rhythm Guitar</span>
-                        </a>
-                    </div>
-                    <div class="team__member__wrap uk-width-1-2 uk-width-1-3@m">
-                        <a class="team__member" data-uk-toggle="target: #eshaan">
-                            <div class="cover__photo uk-background-cover uk-transition-toggle"
-                                data-src="img/team/covers/eshaan-2.jpg" data-uk-img>
-                                <span class="cover__link boxshadow icon icon--dots uk-transition-scale-up"></span>
-                            </div>
-                            <span class="team__name">Eshaan Thakar</span>
-                            <span class="team__vocation">Drums</span>
-                        </a>
-                    </div>
-                    <div class="team__member__wrap uk-width-1-2 uk-width-1-3@m">
-                        <a class="team__member" data-uk-toggle="target: #aravind">
-                            <div class="cover__photo uk-background-cover uk-transition-toggle"
-                                data-src="img/team/covers/aravind-1.jpg" data-uk-img>
-                                <span class="cover__link boxshadow icon icon--dots uk-transition-scale-up"></span>
-                            </div>
-                            <span class="team__name">Aravind Nidadavolu</span>
-                            <span class="team__vocation">Bass</span>
-                        </a>
+
+
+                <div class="available">
+                    <span class="available__label">Available on</span>
+                    <div class="available__links">
+                        <a target="_blank" rel="noopener" href="https://open.spotify.com/artist/3ssz6wQFAbbyt5ivcaFuId">Spotify</a>
+                        <a target="_blank" rel="noopener" href="https://music.apple.com/us/artist/ragav-venkatesan/1696529173">Apple Music</a>
+                        <a target="_blank" rel="noopener" href="https://music.youtube.com/channel/UCdhLEHmdKfr_9IdVcWtnvIg">YouTube Music</a>
+                        <a target="_blank" rel="noopener" href="https://music.amazon.com/artists/B0CBJCDHXZ/ragav-venkatesan">Amazon Music</a>
                     </div>
                 </div>
             </div>
         </section>
-    </div>
-    <!-- .......... End Meet Team Section .......... -->
-    <!-- .......... Tour Section .......... -->
-    <!--
-    <section id="shows" class="events uk-section"
-        data-uk-scrollspy="cls:uk-animation-fade; offset-top: 80px; delay: 300">
-        <div class="container--min uk-container">
-            <h2 class="uk-h2 uk-margin-bottom">Upcoming Shows</h2>
-            <div class="events__table list--striped bg-dark--1">
-                <div class="list__item">
-                    <div class="events__date uk-width-auto">
-                        <span class="events__day">4</span>
-                        <span class="events__month">OCT</span>
-                        <span class="events__year">2025</span>
-                    </div>
-                    <div class="events__location uk-width-expand">
-                        <span class="events__place">Mermaid Lounge</span>
-                        <span class="events__club">Seattle, WA</span>
-                    </div>
-                    <div class="events__booking uk-width-1-1 uk-width-1-3@s">
-                        <a href="#" data-uk-toggle="target: #article-mermaid-lounge-10-4-25" class="btn">Info &
-                            Tickets</a>
-                    </div>
+
+        <!-- Shows -->
+        <section id="shows">
+            <div class="wrap">
+                <div class="section-head">
+                    <h2>Shows</h2>
+                    <svg class="ornament divider" viewBox="0 0 640 48" aria-hidden="true"><use href="#orn-divider" /></svg>
                 </div>
+                <ul class="shows">
+                    <li class="show"><span class="show__date"><b>4</b><span>OCT 2025</span></span><span class="show__venue">Mermaid Lounge</span><span class="show__city">Seattle, WA</span><span class="show__more"></span></li>
+                    <li class="show"><span class="show__date"><b>1</b><span>MAY 2025</span></span><span class="show__venue">Chop Suey</span><span class="show__city">Seattle, WA</span><span class="show__more"><button type="button" data-open="hl-chopsuey">Highlights</button></span></li>
+                    <li class="show"><span class="show__date"><b>17</b><span>APR 2025</span></span><span class="show__venue">Skylark Cafe</span><span class="show__city">Seattle, WA</span><span class="show__more"><button type="button" data-open="hl-skylark">Highlights</button></span></li>
+                    <li class="show"><span class="show__date"><b>14</b><span>MAR 2025</span></span><span class="show__venue">Central Saloon</span><span class="show__city">Seattle, WA</span><span class="show__more"><button type="button" data-open="hl-central">Highlights</button></span></li>
+                    <li class="show"><span class="show__date"><b>23</b><span>FEB 2025</span></span><span class="show__venue">Sunset Tavern</span><span class="show__city">Seattle, WA</span><span class="show__more"><button type="button" data-open="hl-sunset">Highlights</button></span></li>
+                    <li class="show"><span class="show__date"><b>1</b><span>FEB 2025</span></span><span class="show__venue">No Fun Bar</span><span class="show__city">Portland, OR</span><span class="show__more"><button type="button" data-open="hl-nofun">Highlights</button></span></li>
+                    <li class="show"><span class="show__date"><b>12</b><span>SEP 2024</span></span><span class="show__venue">Blue Moon Tavern</span><span class="show__city">Seattle, WA</span><span class="show__more"><button type="button" data-open="hl-bluemoon">Highlights</button></span></li>
+                    <li class="show"><span class="show__date"><b>30</b><span>JUL 2024</span></span><span class="show__venue">High Dive</span><span class="show__city">Seattle, WA</span><span class="show__more"><button type="button" data-open="hl-highdive">Highlights</button></span></li>
+                </ul>
             </div>
-        </div>
-    </section>
-    -->
-    <!-- .......... End Tour Section .......... -->
-    <!-- .......... Tour Section .......... -->
-    <section id="past_tour" class="events uk-section"
-        data-uk-scrollspy="cls:uk-animation-fade; offset-top: 80px; delay: 300">
-        <div class="container--min uk-container">
-            <h2 class="uk-h2 uk-margin-bottom">Past Shows</h2>
-            <div class="events__table list--striped bg-dark--1">
-                <!-- .......... Tour Item .......... -->
-                <div class="list__item">
-                    <div class="events__date uk-width-auto">
-                        <span class="events__day">4</span>
-                        <span class="events__month">OCT</span>
-                        <span class="events__year">2025</span>
-                    </div>
-                    <div class="events__location uk-width-expand">
-                        <span class="events__place">Mermaid Lounge</span>
-                        <span class="events__club">Seattle, WA</span>
-                    </div>
+        </section>
+
+        <!-- Live performances -->
+        <section id="live" class="band">
+            <div class="wrap">
+                <div class="section-head">
+                    <h2>Live Performances</h2>
+                    <svg class="ornament divider" viewBox="0 0 640 48" aria-hidden="true"><use href="#orn-divider" /></svg>
                 </div>
-                <!-- .......... End Tour Item .......... -->
-                <!-- .......... Tour Item .......... -->
-                <div class="list__item">
-                    <div class="events__date uk-width-auto">
-                        <span class="events__day">1</span>
-                        <span class="events__month">MAY</span>
-                        <span class="events__year">2025</span>
+                <div class="videos">
+                    <div class="video">
+                        <div class="embed yt"><iframe src="https://www.youtube-nocookie.com/embed/-s-avDEeM5A" loading="lazy" title="Yet, I Rise" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe><span class="yt__play" aria-hidden="true"><svg width="22" height="22"><use href="#icon-play" /></svg></span></div>
+                        <h3 class="video__title">Yet, I Rise</h3>
                     </div>
-                    <div class="events__location uk-width-expand">
-                        <span class="events__place">Chop Suey</span>
-                        <span class="events__club">Seattle, WA</span>
+                    <div class="video">
+                        <div class="embed yt"><iframe src="https://www.youtube-nocookie.com/embed/1Ew0jQjpfZs" loading="lazy" title="Dual States of Existence" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe><span class="yt__play" aria-hidden="true"><svg width="22" height="22"><use href="#icon-play" /></svg></span></div>
+                        <h3 class="video__title">Dual States of Existence</h3>
                     </div>
-                    <div class="events__booking uk-width-1-1 uk-width-1-3@s">
-                        <a href="#" data-uk-toggle="target: #article-chop-suey-5-1-25" class="btn">Highlights</a>
-                    </div>
-                </div>
-                <!-- .......... End Tour Item .......... -->
-                <!-- .......... Tour Item .......... -->
-                <div class="list__item">
-                    <div class="events__date uk-width-auto">
-                        <span class="events__day">17</span>
-                        <span class="events__month">APR</span>
-                        <span class="events__year">2025</span>
-                    </div>
-                    <div class="events__location uk-width-expand">
-                        <span class="events__place">Skylark Cafe</span>
-                        <span class="events__club">Seattle, WA</span>
-                    </div>
-                    <div class="events__booking uk-width-1-1 uk-width-1-3@s">
-                        <a href="#" data-uk-toggle="target: #article-skylark-4-17-25" class="btn">Highlights</a>
-                    </div>
-                </div>
-                <!-- .......... End Tour Item .......... -->
-                <!-- .......... Tour Item .......... -->
-                <div class="list__item">
-                    <div class="events__date uk-width-auto">
-                        <span class="events__day">14</span>
-                        <span class="events__month">MAR</span>
-                        <span class="events__year">2025</span>
-                    </div>
-                    <div class="events__location uk-width-expand">
-                        <span class="events__place">Central Saloon</span>
-                        <span class="events__club">Seattle, WA</span>
-                    </div>
-                    <div class="events__booking uk-width-1-1 uk-width-1-3@s">
-                        <a href="#" data-uk-toggle="target: #article-central-3-14-25" class="btn">Highlights</a>
-                    </div>
-                </div>
-                <!-- .......... End Tour Item .......... -->
-                <!-- .......... Tour Item .......... -->
-                <div class="list__item">
-                    <div class="events__date uk-width-auto">
-                        <span class="events__day">23</span>
-                        <span class="events__month">FEB</span>
-                        <span class="events__year">2025</span>
-                    </div>
-                    <div class="events__location uk-width-expand">
-                        <span class="events__place">Sunset Tavern</span>
-                        <span class="events__club">Seattle, WA</span>
-                    </div>
-                    <div class="events__booking uk-width-1-1 uk-width-1-3@s">
-                        <a href="#" data-uk-toggle="target: #article-sunset-2-23-25" class="btn">Highlights</a>
-                    </div>
-                </div>
-                <!-- .......... End Tour Item .......... -->
-                <!-- .......... Tour Item .......... -->
-                <div class="list__item">
-                    <div class="events__date uk-width-auto">
-                        <span class="events__day">1</span>
-                        <span class="events__month">FEB</span>
-                        <span class="events__year">2025</span>
-                    </div>
-                    <div class="events__location uk-width-expand">
-                        <span class="events__place">No Fun Bar</span>
-                        <span class="events__club">Portland, OR</span>
-                    </div>
-                    <div class="events__booking uk-width-1-1 uk-width-1-3@s">
-                        <a href="#" data-uk-toggle="target: #article-nofun-2-1-25" class="btn">Highlights</a>
-                    </div>
-                </div>
-                <!-- .......... End Tour Item .......... -->
-                <!-- .......... Tour Item .......... -->
-                <div class="list__item">
-                    <div class="events__date uk-width-auto">
-                        <span class="events__day">12</span>
-                        <span class="events__month">SEP</span>
-                        <span class="events__year">2024</span>
-                    </div>
-                    <div class="events__location uk-width-expand">
-                        <span class="events__place">Blue Moon Tavern</span>
-                        <span class="events__club">Seattle, WA</span>
-                    </div>
-                    <div class="events__booking uk-width-1-1 uk-width-1-3@s">
-                        <a href="#" data-uk-toggle="target: #article-bluemoon-9-12-24" class="btn">Highlights</a>
-                    </div>
-                </div>
-                <!-- .......... End Tour Item .......... -->
-                <!-- .......... Tour Item .......... -->
-                <div class="list__item">
-                    <div class="events__date uk-width-auto">
-                        <span class="events__day">30</span>
-                        <span class="events__month">JUL</span>
-                        <span class="events__year">2024</span>
-                    </div>
-                    <div class="events__location uk-width-expand">
-                        <span class="events__place">High Dive</span>
-                        <span class="events__club">Seattle, WA</span>
-                    </div>
-                    <div class="events__booking uk-width-1-1 uk-width-1-3@s">
-                        <a href="#" data-uk-toggle="target: #article-highdive-7-30-24" class="btn">Highlights</a>
-                    </div>
-                </div>
-                <!-- .......... End Tour Item .......... -->
-            </div>
-        </div>
-    </section>
-    <!-- .......... End Tour Section .......... -->
-    <!-- ........... Bands in town .............-->
-    <div style="display:none">
-        <section id="past_tour" class="events uk-section"
-            data-uk-scrollspy="cls:uk-animation-fade; offset-top: 80px; delay: 300">
-            <div class="container--min uk-container">
-                <h2 class="uk-h2 uk-margin-bottom">Bands in town</h2>
-                <div class="events__table list--striped bg-dark--1">
-                    <script charset="utf-8" src="https://widgetv3.bandsintown.com/main.min.js"></script>
-                    <script charset="utf-8" src="https://widgetv3.bandsintown.com/main.min.js"></script>
-                    <script charset="utf-8" src="https://widgetv3.bandsintown.com/main.min.js"></script>
-                    <script charset="utf-8" src="https://widgetv3.bandsintown.com/main.min.js"></script>
-                    <a class="bit-widget-initializer" data-artist-name="id_15556032" data-events-to-display=""
-                        data-background-color="rgba(47,44,91,1)" data-separator-color="rgba(146,148,199,1)"
-                        data-text-color="rgba(255,255,255,1)" data-font="Verdana" data-auto-style="true"
-                        data-button-label-capitalization="uppercase" data-header-capitalization="uppercase"
-                        data-location-capitalization="uppercase" data-venue-capitalization="uppercase"
-                        data-display-local-dates="true" data-local-dates-position="tab" data-display-past-dates="true"
-                        data-display-details="true" data-display-lineup="true" data-display-start-time="false"
-                        data-social-share-icon="true" data-display-limit="all" data-date-format="MMM. D, YYYY"
-                        data-date-orientation="horizontal" data-date-border-color="#4A4A4A" data-date-border-width="1px"
-                        data-date-capitalization="capitalize" data-date-border-radius="10px"
-                        data-event-ticket-cta-size="small" data-event-custom-ticket-text=""
-                        data-event-ticket-text="TICKETS" data-event-ticket-icon="false"
-                        data-event-ticket-cta-text-color="rgba(255,255,255,1)"
-                        data-event-ticket-cta-bg-color="rgba(109,2,229,1)"
-                        data-event-ticket-cta-border-color="rgba(109,2,229,1)" data-event-ticket-cta-border-width="0px"
-                        data-event-ticket-cta-border-radius="2px" data-sold-out-button-text-color="rgba(255,255,255,1)"
-                        data-sold-out-button-background-color="rgba(74,74,74,1)"
-                        data-sold-out-button-border-color="rgba(74,74,74,1)" data-sold-out-button-clickable="true"
-                        data-event-rsvp-position="left" data-event-rsvp-cta-size="medium"
-                        data-event-rsvp-only-show-icon="false" data-event-rsvp-text="RSVP" data-event-rsvp-icon="false"
-                        data-event-rsvp-cta-text-color="rgba(255,255,255,1)"
-                        data-event-rsvp-cta-bg-color="rgba(109,2,229,1)"
-                        data-event-rsvp-cta-border-color="rgba(109,2,229,1)" data-event-rsvp-cta-border-width="1px"
-                        data-event-rsvp-cta-border-radius="2px" data-follow-section-position="top"
-                        data-follow-section-alignment="center" data-follow-section-header-text="RSVP & TICKETS"
-                        data-follow-section-cta-size="medium" data-follow-section-cta-text="FOLLOW"
-                        data-follow-section-cta-icon="true" data-follow-section-cta-text-color="rgba(255,255,255,1)"
-                        data-follow-section-cta-bg-color="rgba(109,2,229,1)"
-                        data-follow-section-cta-border-color="rgba(109,2,229,1)"
-                        data-follow-section-cta-border-width="0px" data-follow-section-cta-border-radius="2px"
-                        data-play-my-city-position="hidden" data-play-my-city-alignment="center"
-                        data-play-my-city-header-text="Don’t see a show near you?" data-play-my-city-cta-size="medium"
-                        data-play-my-city-cta-text="REQUEST A SHOW" data-play-my-city-cta-icon="false"
-                        data-play-my-city-cta-text-color="rgba(255,255,255,1)"
-                        data-play-my-city-cta-bg-color="rgba(74,74,74,1)"
-                        data-play-my-city-cta-border-color="rgba(74,74,74,1)" data-play-my-city-cta-border-width="0px"
-                        data-play-my-city-cta-border-radius="2px" data-optin-font="" data-optin-text-color=""
-                        data-optin-bg-color="" data-optin-cta-text-color="" data-optin-cta-bg-color=""
-                        data-optin-cta-border-width="" data-optin-cta-border-radius="" data-optin-cta-border-color=""
-                        data-language="en" data-layout-breakpoint="500" data-app-id="" data-affil-code=""
-                        data-bit-logo-position="hidden" data-bit-logo-color="rgba(255,255,255,1)"></a>
                 </div>
             </div>
         </section>
-    </div>
-    <!-- .......... Video Section .......... -->
-    <section id="video" class="video uk-section"
-        data-uk-scrollspy="cls:uk-animation-fade; offset-top: 80px; delay: 300">
-        <div class="container--min uk-container uk-margin-large-bottom">
-            <h2 class="uk-h2">Videos</h2>
-        </div>
-        <div class="js-video-slider container--special uk-container uk-container-large uk-position-relative"
-            tabindex="-1" data-uk-slider="finite: false">
-            <ul class="uk-slider-items uk-child-width-1-2@s uk-child-width-1-3@m uk-child-width-1-4@l">
-                <!-- .......... Video Item .......... -->
-                <li class="video__column uk-width-2-3@s uk-width-1-2@m">
-                    <div class="embed-container">
-                        <iframe width="560" height="315"
-                            src="https://www.youtube.com/embed/-s-avDEeM5A?si=Wp_X19DrV10M86Wh" title="Yet, I Rise"
-                            frameborder="0"
-                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                            referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-                    </div>
-                </li>
-                <!-- .......... End Video Item .......... -->
-                <!-- .......... Video Item .......... -->
-                <li class="video__column uk-width-2-3@s uk-width-1-2@m">
-                    <div class="embed-container">
-                        <iframe width="560" height="315"
-                            src="https://www.youtube.com/embed/1Ew0jQjpfZs?si=RuNn1hwYpx5GUdp4"
-                            title="Dual States of Existence" frameborder="0"
-                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                            referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-                    </div>
-                </li>
-                <!-- .......... End Video Item .......... -->
-                <!-- .......... End Video Items .......... -->
-            </ul>
-            <!-- .......... Video Slider Controls .......... -->
-            <a class="slider__control uk-position-center-left" href="#" data-uk-slidenav-previous
-                data-uk-slider-item="previous"></a>
-            <a class="slider__control uk-position-center-right" href="#" data-uk-slidenav-next
-                data-uk-slider-item="next"></a>
-            <!-- .......... End Video Slider Controls .......... -->
-        </div>
-    </section>
-    <!-- .......... End Video Section .......... -->
-    <div style="display:none">
-        <!-- .......... News Section .......... -->
-        <section id="news" class="news uk-section"
-            data-uk-scrollspy="cls:uk-animation-fade; offset-top: 80px; delay: 300">
-            <div class="container--min uk-container uk-margin-large-bottom">
-                <h2 class="uk-h2">News</h2>
-            </div>
-            <div class="container--special uk-container uk-container-large">
-                <div class="slider slider--news uk-position-relative" tabindex="-1" data-uk-slider="finite: true">
-                    <ul class="uk-slider-items uk-child-width-1-2@s uk-child-width-1-3@m uk-child-width-1-4@l uk-child-width-1-5@xl uk-grid"
-                        data-uk-grid>
-                        <!-- .......... News Item .......... -->
-                        <li>
-                            <div class="uk-card">
-                                <div class="uk-card-media-top">
-                                    <a href="#" data-uk-toggle="target: #"
-                                        class="cover__photo uk-background-cover uk-transition-toggle"
-                                        data-src="img/news/01.jpg" data-uk-img>
-                                        <span
-                                            class="cover__link boxshadow icon icon--dots uk-transition-scale-up"></span>
-                                    </a>
-                                </div>
-                                <div class="uk-card-body">
-                                    <h3 class="news__title">I should be incapable of drawing a single stroke</h3>
-                                    <div class="uk-flex uk-flex-middle uk-flex-between">
-                                        <div class="events__date uk-width-auto">
-                                            <span class="events__day">20</span>
-                                            <span class="events__month">SEP</span>
-                                            <span class="events__year">2021</span>
-                                        </div>
-                                        <a href="#" data-uk-toggle="target: #" class="news__more btn btn--more">
-                                            Read
-                                            more
-                                            <span class="icon icon--dots"></span>
-                                        </a>
-                                    </div>
-                                </div>
-                            </div>
-                        </li>
-                        <!-- .......... End News Item .......... -->
-                    </ul>
-                    <!-- .......... News Slider Controls .......... -->
-                    <a class="slider__control uk-position-center-left" href="#" data-uk-slidenav-previous
-                        data-uk-slider-item="previous"></a>
-                    <a class="slider__control uk-position-center-right" href="#" data-uk-slidenav-next
-                        data-uk-slider-item="next"></a>
-                    <!-- .......... End News Slider Controls .......... -->
+
+        <!-- Contacts -->
+        <section id="contacts" class="contacts">
+            <img class="contacts__watermark" src="img/web/mandala.png" alt="" aria-hidden="true">
+            <div class="wrap">
+                <div class="section-head">
+                    <h2>Contacts</h2>
+                    <svg class="ornament divider" viewBox="0 0 640 48" aria-hidden="true"><use href="#orn-divider" /></svg>
                 </div>
+                <span class="contacts__label">Instagram:</span>
+                <a class="contacts__link" target="_blank" rel="noopener" href="https://www.instagram.com/chirality.band">@chirality.band</a>
             </div>
         </section>
-        <!-- .......... End News Section .......... -->
-    </div>
-    <!-- .......... Contacts Section .......... -->
-    <section id="contacts" class="contacts uk-section"
-        data-uk-scrollspy="cls:uk-animation-fade; offset-top: 80px; delay: 300">
-        <div class="container--min uk-container">
-            <h2 class="uk-h2">Contacts</h2>
-            <div data-uk-grid>
-                <div class="uk-width-1-3@m">
-                    <!-- <h3 class="uk-h3">Organization of concerts</h3> -->
-                    <div data-uk-grid>
-                        <!-- .......... Contacts Details .......... -->
-                        <!--
-                        <p class="contacts__info uk-width-1-1 uk-width-1-2@s uk-width-1-1@m">
-                            <strong class="contacts__subtitle">Call us:</strong>
-                            <br>
-                            <a href="tel:+999999999999">(9999) 999-999-99</a>
-                            <br>
-                            <a href="tel:+888888888888">(8888) 888-888-88</a>
-                        </p>
-                        -->
-                        <p class="contacts__info uk-width-1-1 uk-width-1-2@s uk-width-1-1@m">
-                            <strong class="contacts__subtitle">E-mail:</strong>
-                            <br>
-                            <a href="mailto:ragav.venkatesan@gmail.com">ragav.venkatesan@gmail.com</a>
-                        </p>
-                        <p class="contacts__info uk-width-1-1 uk-width-1-2@s uk-width-1-1@m">
-                            <strong class="contacts__subtitle">Instagram:</strong>
-                            <br>
-                            <a href="https://www.instagram.com/chirality.band">@chirality.band</a>
-                        </p>
-                        <!-- .......... End Contacts Details .......... -->
-                    </div>
-                </div>
-                <!-- .......... Feedback Form .......... -->
-                <!--
-                <div class="uk-width-2-3@m">
-                    <div class="uk-card bg-dark--1">
-                        <div class="contacts__form uk-card-body">
-                            <h3 class="uk-h3">Get in touch</h3>
-                            <form class="js-form" data-uk-grid>
-                                <div class="uk-width-1-2@s">
-                                    <input name="name" class="uk-input" type="text" placeholder="Name">
-                                </div>
-                                <div class="uk-width-1-2@s">
-                                    <input name="email" class="uk-input" type="email" placeholder="E-mail*" data-require="true">
-                                </div>
-                                <div class="uk-width-1-1">
-                                    <textarea name="message" class="uk-textarea" rows="5" placeholder="Message*" data-require="true"></textarea>
-                                </div>
-                                <div class="uk-width-1-1 uk-text-center">
-                                    <p class="form__respond js-respond"></p>
-                                    <input class="btn" type="submit" value="Send">
-                                </div>
-                            </form>
-                        </div>
-                    </div>
-                </div>
-                -->
-                <!-- .......... End Feedback Form .......... -->
+    </main>
+
+    <footer class="site-footer">
+        <div class="wrap">
+            <img class="wordmark" src="img/web/wordmark.png" alt="Chirality" width="220" height="56" loading="lazy">
+            <nav class="nav-links" aria-label="Footer">
+                <a href="#music">Music</a>
+                <a href="#live">Live</a>
+                <a href="#shows">Shows</a>
+                <a href="#contacts">Contacts</a>
+            </nav>
+            <div class="footer-social">
+                <a target="_blank" rel="noopener" href="https://www.youtube.com/@ragav.venkatesan">YouTube</a>
+                <a target="_blank" rel="noopener" href="https://www.instagram.com/chirality.band">Instagram</a>
+                <a target="_blank" rel="noopener" href="https://open.spotify.com/artist/3ssz6wQFAbbyt5ivcaFuId">Spotify</a>
             </div>
+            <p class="copyright">&copy;2024-2025 Chirality, Ragav Venkatesan. All rights reserved.</p>
         </div>
-    </section>
-    <!-- .......... End Contacts Section .......... -->
-    <!-- .......... Footer .......... -->
-    <footer class="footer bg-dark--1 uk-section uk-section-small">
-        <div class="container--min uk-container">
-            <div class="uk-flex uk-flex-between uk-child-width-auto" data-uk-grid>
-                <ul class="nav nav--footer js-scrollspy-nav uk-flex uk-flex-wrap">
-                    <!--<li>
-                        <a href="#members">Members</a>
-                    </li>-->
-                    <li>
-                        <a href="#music">Music</a>
-                    </li>
-                    <li>
-                        <a href="#video">Video</a>
-                    </li>
-                    <li>
-                        <a href="#shows">Shows</a>
-                    </li>
-                    <!-- <li><a href="#news">News</a></li> -->
-                    <li>
-                        <a href="#contacts">Contacts</a>
-                    </li>
-                </ul>
-                <!--
-                <ul class="nav nav--footer uk-flex uk-flex-wrap">
-                    <li><a href="#" data-uk-toggle="target: #modal-text">Terms of use</a></li>
-                    <li><a href="#" data-uk-toggle="target: #modal-text">Privacy Policy</a></li>
-                </ul>
-                -->
-            </div>
-            <div class="social social--footer">
-                <ul class="social__list uk-list uk-align-center">
-                    <li>
-                        <a href="https://www.youtube.com/@ragav.venkatesan" target="_black">
-                            <span class="fab fa-youtube"></span>
-                        </a>
-                    </li>
-                    <li>
-                        <a href="https://www.instagram.com/chirality.band" target="_black">
-                            <span class="fab fa-instagram"></span>
-                        </a>
-                    </li>
-                    <li>
-                        <a href="https://www.youtube.com/redirect?event=channel_description&redir_token=QUFFLUhqazBvVEZvNVk2TVV4OEhxZGh3UzFWTXJLOGNmd3xBQ3Jtc0tscVZzVks0dUtsbEgwcjlGdWlqUVZhUVZsY1JhOVpoaXhRa3BNQU9HdkNHYTFqWkhBazNMSXg5Q1M1Sk1lQmp2dWlhTUFIVW1Pd3hMWl9Dd3F3QkJTMHNkdE8wT05oaDRiWXNDUHhUOHVmOGdwTEttVQ&q=https%3A%2F%2Fopen.spotify.com%2Fartist%2F3ssz6wQFAbbyt5ivcaFuId"
-                            target="_black">
-                            <span class="fab fa-spotify"></span>
-                        </a>
-                    </li>
-                </ul>
-            </div>
-            <p class="footer__copyrights">
-                &copy;2024-2025 Chirality, Ragav Venkatesan. All rights reserved.
-            </p>
-        </div>
-        <a href="#" class="footer__totop" data-uk-totop data-uk-scroll></a>
     </footer>
-    <!-- .......... End Footer .......... -->
-    <!-- .......... Modal Windows .......... -->
-    <div id="ragav" data-uk-modal>
-        <div class="modal modal__profile uk-modal-dialog uk-margin-auto-vertical">
-            <!--<div class="modal__cover uk-cover-container">
-                <img src="img/team/covers/ragav.jpg" data-src="img/team/covers/ragav.jpg" alt="" data-uk-cover>
-            </div>-->
-            <div class="modal__content">
-                <!--<div class="modal__avatar boxshadow uk-background-cover" data-src="img/team/avatars/horacio.jpg"
-                    data-uk-img></div>-->
-                <br>
-                <br>
-                <h3 class="modal__profile__title uk-modal-title uk-text-center">Ragav Venkatesan</h3>
-                <div class="modal__profile__subtitle uk-text-center">Lead Vocal and Guitars</div>
-                <p class="uk-text-left"></p>
-                <div class="social social--modal">
-                    <ul class="social__list uk-list uk-align-center">
-                        <li>
-                            <a href="https://www.youtube.com/@ragav.venkatesan" target="_black">
-                                <span class="fab fa-youtube"></span>
-                            </a>
-                        </li>
-                        <li>
-                            <a href="https://www.instagram.com/ragav.music" target="_black">
-                                <span class="fab fa-instagram"></span>
-                            </a>
-                        </li>
-                        <li>
-                            <a href="https://open.spotify.com/artist/3ssz6wQFAbbyt5ivcaFuId?si=MYCjNIY1SCmUs_TFe1268A"
-                                target="_black">
-                                <span class="fab fa-spotify"></span>
-                            </a>
-                        </li>
-                    </ul>
-                </div>
-            </div>
-            <button class="modal__close uk-modal-close-outside" type="button" data-uk-close></button>
-        </div>
-    </div>
-    <!-- End one modal window -->
-    <div id="eshaan" data-uk-modal>
-        <div class="modal modal__profile uk-modal-dialog uk-margin-auto-vertical">
-            <!--<div class="modal__cover uk-cover-container">
-                <img src="img/team/covers/ragav.jpg" data-src="img/team/covers/ragav.jpg" alt="" data-uk-cover>
-            </div>-->
-            <div class="modal__content">
-                <!--<div class="modal__avatar boxshadow uk-background-cover" data-src="img/team/avatars/horacio.jpg"
-                    data-uk-img></div>-->
-                <br>
-                <br>
-                <h3 class="modal__profile__title uk-modal-title uk-text-center">Eshaan Thakar</h3>
-                <div class="modal__profile__subtitle uk-text-center">Drums</div>
-                <p class="uk-text-left"></p>
-                <div class="social social--modal">
-                    <ul class="social__list uk-list uk-align-center">
-                        <li>
-                            <a href="https://www.instagram.com/eshaan.thakar.music" target="_black">
-                                <span class="fab fa-instagram"></span>
-                            </a>
-                        </li>
-                    </ul>
-                </div>
-            </div>
-            <button class="modal__close uk-modal-close-outside" type="button" data-uk-close></button>
-        </div>
-    </div>
-    <!-- End one modal window -->
-    <div id="aravind" data-uk-modal>
-        <div class="modal modal__profile uk-modal-dialog uk-margin-auto-vertical">
-            <!--<div class="modal__cover uk-cover-container">
-                <img src="img/team/covers/ragav.jpg" data-src="img/team/covers/ragav.jpg" alt="" data-uk-cover>
-            </div>-->
-            <div class="modal__content">
-                <!--<div class="modal__avatar boxshadow uk-background-cover" data-src="img/team/avatars/horacio.jpg"
-                    data-uk-img></div>-->
-                <br>
-                <br>
-                <h3 class="modal__profile__title uk-modal-title uk-text-center">Aravind Nidadavolu</h3>
-                <div class="modal__profile__subtitle uk-text-center">Bass</div>
-                <p class="uk-text-left"></p>
-                <div class="social social--modal">
-                    <ul class="social__list uk-list uk-align-center">
-                        <li>
-                            <a href="https://www.instagram.com/aravind_ni/" target="_black">
-                                <span class="fab fa-instagram"></span>
-                            </a>
-                        </li>
-                    </ul>
-                </div>
-            </div>
-            <button class="modal__close uk-modal-close-outside" type="button" data-uk-close></button>
-        </div>
-    </div>
-    <!-- End one modal window -->
-    <div id="article-keg-of-glory-release" class="js-modal-article" data-uk-modal>
-        <div class="modal modal__article uk-modal-dialog uk-margin-auto-vertical">
-            <button class="modal__close uk-modal-close-outside" type="button" data-uk-close></button>
-            <div class="modal__article_grid uk-grid-collapse uk-child-width-1-2@m uk-flex-middle" data-uk-grid>
-                <div class="cover__photo--1-2 uk-background-cover uk-visible@m" data-src="img/albums/songs/keg.png"
-                    data-uk-img></div>
-                <div class="modal__article_text">
-                    <div class="modal__overflow">
-                        <h2 class="uk-h3">Keg of Glory</h2>
-                        <p>
-                            Keg of Glory is a song valorizing Joshua Lyman from the legendary American TV show,
-                            "The West Wing". It is also about the characteristics of Joshua Lyman such as loyalty,
-                            sincerity
-                            and leadership. It is in honor of that person in our lives who has always been there pushing
-                            up
-                            onward and upward.
-                        </p>
-                        <div class="embed-container">
-                            <iframe style="border-radius:12px"
-                                src="https://open.spotify.com/embed/track/6SpiDvhCztvrigUVUs1Ybc?utm_source=generator"
-                                width="100%" height="152" frameBorder="0" allowfullscreen=""
-                                allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
-                                loading="lazy"></iframe>
-                        </div>
-                        </p>
-                    </div>
-                </div>
+
+    <!-- Show highlights -->
+    <dialog class="highlights" id="hl-chopsuey" aria-labelledby="hl-chopsuey-t">
+        <button class="highlights__close" type="button" aria-label="Close" data-close>&times;</button>
+        <div class="highlights__grid">
+            <div class="highlights__poster"><img src="img/web/poster-chopsuey-5-1.jpg" alt="Chop Suey show poster" loading="lazy"></div>
+            <div class="highlights__body">
+                <h3 id="hl-chopsuey-t">Chop Suey - 5/1/25</h3>
+                <div class="embed yt"><iframe data-src="https://www.youtube-nocookie.com/embed/U1KERfDiChM" title="Again" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe><span class="yt__play" aria-hidden="true"><svg width="22" height="22"><use href="#icon-play" /></svg></span></div>
             </div>
         </div>
-    </div>
-    <!-- End one modal window -->
-    <div id="article-let-go-release" class="js-modal-article" data-uk-modal>
-        <div class="modal modal__article uk-modal-dialog uk-margin-auto-vertical">
-            <button class="modal__close uk-modal-close-outside" type="button" data-uk-close></button>
-            <div class="modal__article_grid uk-grid-collapse uk-child-width-1-2@m uk-flex-middle" data-uk-grid>
-                <div class="cover__photo--1-2 uk-background-cover uk-visible@m" data-src="img/albums/songs/let go.png"
-                    data-uk-img></div>
-                <div class="modal__article_text">
-                    <div class="modal__overflow">
-                        <h2 class="uk-h3">Let Go</h2>
-                        <p>
-                            Let Go is a FCC friendly song about a war. Written during a time of unprecedented global
-                            calamities, let go is the plea of an injured father urging his daughter with increasing
-                            desperation to leave him behind in the warzone and find a future for herself. The song
-                            vocalizes real images of war that were depicted in news media during the year from various
-                            locations and touches upon the unfairness of the destruction on innocent populations that
-                            are simply trying to get by. For a song that is part of a prog-rock EP, let go is a simple
-                            and approachable 4/4 rhythm with a simple harmonic structure, emphasizing emotion through
-                            its orchestration, arrangement and lyrics.
-                        </p>
-                        <div class="embed-container">
-                            <iframe style="border-radius:12px"
-                                src="https://open.spotify.com/embed/track/4tzY3wMOU4PuVFlXJ4HOmF?utm_source=generator&theme=0"
-                                width="100%" height="152" frameBorder="0" allowfullscreen=""
-                                allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
-                                loading="lazy"></iframe>
-                        </div>
-                        </p>
-                    </div>
-                </div>
+    </dialog>
+
+    <dialog class="highlights" id="hl-skylark" aria-labelledby="hl-skylark-t">
+        <button class="highlights__close" type="button" aria-label="Close" data-close>&times;</button>
+        <div class="highlights__grid">
+            <div class="highlights__poster"><img src="img/web/poster-skylark-4-17.jpg" alt="Skylark Cafe show poster" loading="lazy"></div>
+            <div class="highlights__body">
+                <h3 id="hl-skylark-t">Skylark Cafe - 4/17/25</h3>
+                <p>Bands on Bill: Your Local Getaway Driver, Carson, Concrete Island.</p>
+                <img src="img/web/show-skylark.jpg" alt="Skylark show" loading="lazy">
             </div>
         </div>
-    </div>
-    <!-- End one modal window -->
-    <div id="article-shambo-release" class="js-modal-article" data-uk-modal>
-        <div class="modal modal__article uk-modal-dialog uk-margin-auto-vertical">
-            <button class="modal__close uk-modal-close-outside" type="button" data-uk-close></button>
-            <div class="modal__article_grid uk-grid-collapse uk-child-width-1-2@m uk-flex-middle" data-uk-grid>
-                <div class="cover__photo--1-2 uk-background-cover uk-visible@m" data-src="img/albums/songs/shambo.png"
-                    data-uk-img></div>
-                <div class="modal__article_text">
-                    <div class="modal__overflow">
-                        <h2 class="uk-h3">Shambo</h2>
-                        <p>
-                            Varsha Srikeshava and I were jamming one day and suddenly got inspired to do a Carnatic
-                            fusion.
-                            Almost a year of hard work later we finished this song.
-                            But that was in 2019. After another four years later, I'm finally able to fine-tune this
-                            song to my liking and release it with my solo EP.
-                        </p>
-                        <p>
-                            Shambo is a Thandavam.
-                            A Thandavam is a type of song that has intricate rhythm and is usually written to dance to.
-                            Shambo is a Shiva thandavam and is written for Shiva the destroyer to dance to.
-                            This song is special for me. This is the first song I wrote as part of 'Ragav' my solo
-                            project.
-                            This is also the only song in the EP that was not sung by me.
-                        </p>
-                        <div class="embed-container">
-                            <iframe style="border-radius:12px"
-                                src="https://open.spotify.com/embed/track/2iEjpQf3bigrhEmjRA6NyD?utm_source=generator"
-                                width="100%" height="152" frameBorder="0" allowfullscreen=""
-                                allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
-                                loading="lazy"></iframe>
-                        </div>
-                        </p>
-                    </div>
-                </div>
+    </dialog>
+
+    <dialog class="highlights" id="hl-central" aria-labelledby="hl-central-t">
+        <button class="highlights__close" type="button" aria-label="Close" data-close>&times;</button>
+        <div class="highlights__grid">
+            <div class="highlights__poster"><img src="img/web/poster-central-3-14.jpg" alt="Central Saloon show poster" loading="lazy"></div>
+            <div class="highlights__body">
+                <h3 id="hl-central-t">Central Saloon - 3/14/25</h3>
+                <div class="embed yt"><iframe data-src="https://www.youtube-nocookie.com/embed/ehucUACuWNg" title="Keg of Glory" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe><span class="yt__play" aria-hidden="true"><svg width="22" height="22"><use href="#icon-play" /></svg></span></div>
+                <div class="embed yt"><iframe data-src="https://www.youtube-nocookie.com/embed/y56cMj99oUc" title="Runaway" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe><span class="yt__play" aria-hidden="true"><svg width="22" height="22"><use href="#icon-play" /></svg></span></div>
+                <div class="embed yt"><iframe data-src="https://www.youtube-nocookie.com/embed/wbVP_wss9u0" title="Again" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe><span class="yt__play" aria-hidden="true"><svg width="22" height="22"><use href="#icon-play" /></svg></span></div>
             </div>
         </div>
-    </div>
-    <div id="article-bluemoon-9-12-24" class="js-modal-article" data-uk-modal>
-        <div class="modal modal__article uk-modal-dialog uk-margin-auto-vertical">
-            <button class="modal__close uk-modal-close-outside" type="button" data-uk-close></button>
-            <div class="modal__article_grid uk-grid-collapse uk-child-width-1-2@m uk-flex-middle" data-uk-grid>
-                <div class="cover__photo--1-3 uk-background-cover uk-visible@m" data-uk-img>
-                    <div style="text-align: center;">
-                        <img src="img/posters/bluemoon-9-12.jpg" width="100%">
-                    </div>
-                </div>
-                <div class="modal__article_text">
-                    <div class="modal__overflow">
-                        <h2 class="uk-h3">Bluemoon - 9/12/24</h2>
-                        <div class="embed-container">
-                            <iframe width="560" height="315"
-                                src="https://www.youtube.com/embed/Bm_WIcv1VKw?si=-zQlrvoznOD3LQe7" title="Keg of Glory"
-                                frameborder="0"
-                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                                referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-                        </div>
-                        </p>
-                    </div>
-                </div>
+    </dialog>
+
+    <dialog class="highlights" id="hl-sunset" aria-labelledby="hl-sunset-t">
+        <button class="highlights__close" type="button" aria-label="Close" data-close>&times;</button>
+        <div class="highlights__grid">
+            <div class="highlights__poster"><img src="img/web/poster-sunset-2-23.jpg" alt="Sunset Tavern show poster" loading="lazy"></div>
+            <div class="highlights__body">
+                <h3 id="hl-sunset-t">Sunset Tavern - 2/23/25</h3>
+                <div class="embed yt"><iframe data-src="https://www.youtube-nocookie.com/embed/-s-avDEeM5A" title="Yet, I Rise" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe><span class="yt__play" aria-hidden="true"><svg width="22" height="22"><use href="#icon-play" /></svg></span></div>
+                <div class="embed yt"><iframe data-src="https://www.youtube-nocookie.com/embed/1Ew0jQjpfZs" title="Dual States of Existence" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe><span class="yt__play" aria-hidden="true"><svg width="22" height="22"><use href="#icon-play" /></svg></span></div>
+                <div class="embed yt"><iframe data-src="https://www.youtube-nocookie.com/embed/5YAEldJrk_A" title="Homefree" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe><span class="yt__play" aria-hidden="true"><svg width="22" height="22"><use href="#icon-play" /></svg></span></div>
+                <div class="embed yt"><iframe data-src="https://www.youtube-nocookie.com/embed/Yt2Tf5qp8MQ" title="Let Go" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe><span class="yt__play" aria-hidden="true"><svg width="22" height="22"><use href="#icon-play" /></svg></span></div>
             </div>
         </div>
-    </div>
-    <div id="article-highdive-7-30-24" class="js-modal-article" data-uk-modal>
-        <div class="modal modal__article uk-modal-dialog uk-margin-auto-vertical">
-            <button class="modal__close uk-modal-close-outside" type="button" data-uk-close></button>
-            <div class="modal__article_grid uk-grid-collapse uk-child-width-1-2@m uk-flex-middle" data-uk-grid>
-                <div class="cover__photo--1-3 uk-background-cover uk-visible@m" data-uk-img>
-                    <div style="text-align: center;">
-                        <img src="img/posters/highdive-7-30.jpg" width="100%">
-                    </div>
-                </div>
-                <div class="modal__article_text">
-                    <div class="modal__overflow">
-                        <h2 class="uk-h3">High Dive - 7/30/24</h2>
-                        <div class="embed-container">
-                            <iframe width="560" height="315"
-                                src="https://www.youtube.com/embed/gDkl24tsM8E?si=Ji8bUxnOcWXsWlOL" title="Homefree"
-                                frameborder="0"
-                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                                referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-                        </div>
-                    </div>
-                </div>
+    </dialog>
+
+    <dialog class="highlights" id="hl-nofun" aria-labelledby="hl-nofun-t">
+        <button class="highlights__close" type="button" aria-label="Close" data-close>&times;</button>
+        <div class="highlights__grid">
+            <div class="highlights__poster"><img src="img/web/poster-nofun-2-1.jpg" alt="No Fun Bar show poster" loading="lazy"></div>
+            <div class="highlights__body">
+                <h3 id="hl-nofun-t">No Fun Bar - 2/1/25</h3>
+                <img src="img/web/show-nofun.jpg" alt="No fun show" loading="lazy">
             </div>
         </div>
-    </div>
-    <div id="article-nofun-2-1-25" class="js-modal-article" data-uk-modal>
-        <div class="modal modal__article uk-modal-dialog uk-margin-auto-vertical">
-            <button class="modal__close uk-modal-close-outside" type="button" data-uk-close></button>
-            <div class="modal__article_grid uk-grid-collapse uk-child-width-1-2@m uk-flex-middle" data-uk-grid>
-                <div class="cover__photo--1-3 uk-background-cover uk-visible@m" data-uk-img>
-                    <div style="text-align: center;">
-                        <img src="img/posters/nofun-2-1.jpg" width="100%">
-                    </div>
-                </div>
-                <div class="modal__article_text">
-                    <div class="modal__overflow">
-                        <h2 class="uk-h3">No Fun Bar - 2/1/25</h2>
-                        <div class="cover__photo--1-3 uk-background-cover uk-visible@m" data-uk-img>
-                            <div style="text-align: center;">
-                                <img src="img/photos/no-fun-2-1-25/no-fun-photo.jpg" alt="No fun show" width="215em">
-                            </div>
-                        </div>
-                    </div>
-                </div>
+    </dialog>
+
+    <dialog class="highlights" id="hl-bluemoon" aria-labelledby="hl-bluemoon-t">
+        <button class="highlights__close" type="button" aria-label="Close" data-close>&times;</button>
+        <div class="highlights__grid">
+            <div class="highlights__poster"><img src="img/web/poster-bluemoon-9-12.jpg" alt="Blue Moon Tavern show poster" loading="lazy"></div>
+            <div class="highlights__body">
+                <h3 id="hl-bluemoon-t">Bluemoon - 9/12/24</h3>
+                <div class="embed yt"><iframe data-src="https://www.youtube-nocookie.com/embed/Bm_WIcv1VKw" title="Keg of Glory" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe><span class="yt__play" aria-hidden="true"><svg width="22" height="22"><use href="#icon-play" /></svg></span></div>
             </div>
         </div>
-    </div>
-    <div id="article-sunset-2-23-25" class="js-modal-article" data-uk-modal>
-        <div class="modal modal__article uk-modal-dialog uk-margin-auto-vertical">
-            <button class="modal__close uk-modal-close-outside" type="button" data-uk-close></button>
-            <div class="modal__article_grid uk-grid-collapse uk-child-width-1-2@m uk-flex-middle" data-uk-grid>
-                <div class="cover__photo--1-3 uk-background-cover uk-visible@m" data-uk-img>
-                    <div style="text-align: center;">
-                        <img src="img/posters/sunset-2-23.jpg" width="100%">
-                    </div>
-                </div>
-                <div class="modal__article_text">
-                    <div class="modal__overflow">
-                        <h2 class="uk-h3">Sunset Tavern- 2/23/25</h2>
-                        <div class="embed-container">
-                            <iframe width="560" height="315"
-                                src="https://www.youtube.com/embed/-s-avDEeM5A?si=uTPkQvIWrciu7gV4" title="Yet, I Rise"
-                                frameborder="0"
-                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                                referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-                        </div>
-                        <br>
-                        <div class="embed-container">
-                            <iframe width="560" height="315"
-                                src="https://www.youtube.com/embed/1Ew0jQjpfZs?si=pwQ7os2I0Y--jocr"
-                                title="Dual States of Existence" frameborder="0"
-                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                                referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-                        </div>
-                        <br>
-                        <div class="embed-container">
-                            <iframe width="560" height="315"
-                                src="https://www.youtube.com/embed/5YAEldJrk_A?si=0YWSlVOo83RpnSmx" title="Homefree"
-                                frameborder="0"
-                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                                referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-                        </div>
-                        <br>
-                        <div class="embed-container">
-                            <iframe width="560" height="315"
-                                src="https://www.youtube.com/embed/Yt2Tf5qp8MQ?si=4LZpsNHmAZRyjvoG" title="Let Go"
-                                frameborder="0"
-                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                                referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-                        </div>
-                    </div>
-                </div>
+    </dialog>
+
+    <dialog class="highlights" id="hl-highdive" aria-labelledby="hl-highdive-t">
+        <button class="highlights__close" type="button" aria-label="Close" data-close>&times;</button>
+        <div class="highlights__grid">
+            <div class="highlights__poster"><img src="img/web/poster-highdive-7-30.jpg" alt="High Dive show poster" loading="lazy"></div>
+            <div class="highlights__body">
+                <h3 id="hl-highdive-t">High Dive - 7/30/24</h3>
+                <div class="embed yt"><iframe data-src="https://www.youtube-nocookie.com/embed/gDkl24tsM8E" title="Homefree" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe><span class="yt__play" aria-hidden="true"><svg width="22" height="22"><use href="#icon-play" /></svg></span></div>
             </div>
         </div>
-    </div>
-    <div id="article-central-3-14-25" class="js-modal-article" data-uk-modal>
-        <div class="modal modal__article uk-modal-dialog uk-margin-auto-vertical">
-            <button class="modal__close uk-modal-close-outside" type="button" data-uk-close></button>
-            <div class="modal__article_grid uk-grid-collapse uk-child-width-1-2@m uk-flex-middle" data-uk-grid>
-                <div class="cover__photo--1-3 uk-background-cover uk-visible@m" data-uk-img>
-                    <div style="text-align: center;">
-                        <img src="img/posters/central-3-14.jpg" width="100%">
-                    </div>
-                </div>
-                <div class="modal__article_text">
-                    <div class="modal__overflow">
-                        <h2 class="uk-h3">Central Saloon - 3/14/25</h2>
-                        <div class="embed-container">
-                            <iframe width="560" height="315"
-                                src="https://www.youtube.com/embed/ehucUACuWNg?si=Via-QLRDB35vLX4o" title="Keg of Glory"
-                                frameborder="0"
-                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                                referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-                        </div><br>
-                        <div class="embed-container">
-                            <iframe width="560" height="315"
-                                src="https://www.youtube.com/embed/y56cMj99oUc?si=ZMPNPPMprGnSKuOA" title="Runaway"
-                                frameborder="0"
-                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                                referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-                        </div><br>
-                        <div class="embed-container">
-                            <iframe width="560" height="315"
-                                src="https://www.youtube.com/embed/wbVP_wss9u0?si=c7jvSo3DWULuFhL6" title="Again"
-                                frameborder="0"
-                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                                referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-                        </div><br>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
-    <div id="article-skylark-4-17-25" class="js-modal-article" data-uk-modal>
-        <div class="modal modal__article uk-modal-dialog uk-margin-auto-vertical">
-            <button class="modal__close uk-modal-close-outside" type="button" data-uk-close></button>
-            <div class="modal__article_grid uk-grid-collapse uk-child-width-1-2@m uk-flex-middle" data-uk-grid>
-                <div class="cover__photo--1-3 uk-background-cover uk-visible@m" data-uk-img>
-                    <div style="text-align: center;">
-                        <img src="img/posters/skylark-4-17.jpg" width="100%">
-                    </div>
-                </div>
-                <div class="modal__article_text">
-                    <div class="modal__overflow">
-                        <h2 class="uk-h3">Skylark Cafe - 4/17/25</h2>
-                        <p>
-                            Bands on Bill: Your Local Getaway Driver, Carson, Concrete Island.
-                        </p>
-                        <div style="text-align: center;">
-                            <img src="img/photos/skylark-4-17-25/skylark-photo.jpg" alt="Skylark show" width="215em">
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
-    <div id="article-chop-suey-5-1-25" class="js-modal-article" data-uk-modal>
-        <div class="modal modal__article uk-modal-dialog uk-margin-auto-vertical">
-            <button class="modal__close uk-modal-close-outside" type="button" data-uk-close></button>
-            <div class="modal__article_grid uk-grid-collapse uk-child-width-1-2@m uk-flex-middle" data-uk-grid>
-                <div class="cover__photo--1-3 uk-background-cover uk-visible@m" data-uk-img>
-                    <div style="text-align: center;">
-                        <img src="img/posters/chopsuey-5-1.jpg" width="100%">
-                    </div>
-                </div>
-                <div class="modal__article_text">
-                    <div class="modal__overflow">
-                        <h2 class="uk-h3">Chop Suey - 5/1/25</h2>
-                        <div class="embed-container">
-                            <iframe width="560" height="315"
-                                src="https://www.youtube.com/embed/U1KERfDiChM?si=NSloIaAVMr-6mbq2" title="Again"
-                                frameborder="0"
-                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                                referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-                        </div><br>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
-    <!-- .......... End Modal Windows .......... -->
-    <!-- .......... Scripts .......... -->
-    <script src="js/jquery.min.js"></script>
-    <script src="js/uikit.min.js"></script>
-    <script src="js/mediaelement-and-player.min.js"></script>
-    <script src="js/scripts.js"></script>
-    <!-- .......... End Scripts .......... -->
+    </dialog>
+
+    <script src="js/site.js?v=10"></script>
+    <script src="https://open.spotify.com/embed/iframe-api/v1" async></script>
 </body>
 
 </html>
