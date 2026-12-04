@@ -2,13 +2,23 @@
 // When the visitor clicks into a player, the overlay comes off.
 // Highlight windows load their videos when opened and reset them when closed.
 (function () {
+  // A click into a player moves focus into its iframe. The page only hears a 'blur' when
+  // focus first leaves it; moving from one player to another fires nothing. So while
+  // focus is away, keep checking which player has it.
+  var watch = null;
+  function markActive() {
+    var el = document.activeElement;
+    if (el && el.tagName === 'IFRAME' && el.parentNode.classList.contains('yt')) {
+      el.parentNode.classList.add('is-playing');
+    }
+  }
   window.addEventListener('blur', function () {
-    setTimeout(function () {
-      var el = document.activeElement;
-      if (el && el.tagName === 'IFRAME' && el.parentNode.classList.contains('yt')) {
-        el.parentNode.classList.add('is-playing');
-      }
-    }, 0);
+    setTimeout(markActive, 0);
+    if (!watch) watch = setInterval(markActive, 250);
+  });
+  window.addEventListener('focus', function () {
+    clearInterval(watch);
+    watch = null;
   });
 
   document.querySelectorAll('[data-open]').forEach(function (btn) {
