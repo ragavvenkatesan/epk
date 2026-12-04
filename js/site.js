@@ -132,3 +132,26 @@ window.onSpotifyIframeApiReady = function (IFrameAPI) {
   window.addEventListener('resize', update);
   update();
 })();
+
+// Draw-in on scroll: ornaments trace themselves and hairlines grow as they come into view.
+// Pieces arriving together follow one another in a short cascade.
+(function () {
+  if (!document.documentElement.classList.contains('motion')) return;
+  var sel = 'svg.corner, svg.divider, .band, .shows, .show, .facts, .tracks, .track__links';
+  var els = document.querySelectorAll(sel);
+  if (!('IntersectionObserver' in window)) {
+    els.forEach(function (el) { el.classList.add('drawn'); });
+    return;
+  }
+  var io = new IntersectionObserver(function (entries) {
+    var k = 0;
+    entries.forEach(function (e) {
+      // Draw on arrival; anything already scrolled past (after a jump) is simply shown drawn.
+      if (!e.isIntersecting && e.boundingClientRect.bottom > 0) return;
+      e.target.style.setProperty('--dd', Math.min(k++ * 0.08, 0.8).toFixed(2) + 's');
+      e.target.classList.add('drawn');
+      io.unobserve(e.target);
+    });
+  }, { rootMargin: '0px 0px -6% 0px' });
+  els.forEach(function (el) { io.observe(el); });
+})();

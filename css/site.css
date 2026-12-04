@@ -255,3 +255,38 @@ dialog.highlights::backdrop { background: rgba(0, 0, 0, .8); }
 .frame--videos { padding: clamp(28px, 4vw, 48px); }
 .frame--shows { max-width: 840px; margin: 0 auto; padding: clamp(28px, 4vw, 40px); }
 .frame--contacts { display: flex; flex-direction: column; align-items: center; gap: 12px; padding: 44px clamp(48px, 8vw, 96px); }
+
+/* Draw-in on scroll (as on ragav.net). Only with the "motion" class, which is set when
+   the visitor has not asked for reduced motion. The script adds "drawn" as each piece
+   scrolls into view. */
+@property --ink { syntax: "<number>"; inherits: true; initial-value: 0; }
+@property --draw { syntax: "<percentage>"; inherits: true; initial-value: 100%; }
+
+/* Brass ornaments trace their strokes in, then the dots and diamonds fill. */
+#orn-divider [pathLength], #orn-corner [pathLength] { stroke-dasharray: 1 2; stroke-dashoffset: var(--ink); }
+#orn-divider [fill="currentColor"], #orn-corner [fill="currentColor"] { fill-opacity: calc(1 - var(--ink) * 3); }
+html.motion :is(svg.corner, svg.divider) { --ink: 1; opacity: calc((1 - var(--ink)) * 20); }
+html.motion :is(svg.corner, svg.divider).drawn { --ink: 0; transition: --ink 1.8s cubic-bezier(.45, .05, .25, 1) var(--dd, 0s); }
+
+/* Hairlines and borders grow out along their length. */
+html.motion :is(.band, .shows, .show, .facts, .tracks, .track__links) { --draw: 0%; background-origin: border-box; }
+html.motion :is(.band, .shows, .show, .facts, .tracks, .track__links).drawn { --draw: 100%; transition: --draw 1.4s cubic-bezier(.45, .05, .25, 1) var(--dd, 0s); }
+html.motion .band {
+  border-color: transparent;
+  background: linear-gradient(var(--line-soft), var(--line-soft)) left top / var(--draw) 1px no-repeat,
+              linear-gradient(var(--line-soft), var(--line-soft)) right bottom / var(--draw) 1px no-repeat, var(--basalt);
+  background-origin: border-box;
+}
+html.motion .shows { border-top-color: transparent; background: linear-gradient(var(--line), var(--line)) center top / var(--draw) 1px no-repeat; background-origin: border-box; }
+html.motion .show { border-bottom-color: transparent; background: linear-gradient(var(--line), var(--line)) left bottom / var(--draw) 1px no-repeat; background-origin: border-box; }
+html.motion .facts { border-top-color: transparent; background: linear-gradient(var(--line), var(--line)) left top / var(--draw) 1px no-repeat; background-origin: border-box; }
+html.motion .facts--radio { background: none; }
+html.motion .tracks {
+  border-color: transparent;
+  background: linear-gradient(var(--line), var(--line)) left top / var(--draw) 1px no-repeat,
+              linear-gradient(var(--line), var(--line)) right top / 1px var(--draw) no-repeat,
+              linear-gradient(var(--line), var(--line)) right bottom / var(--draw) 1px no-repeat,
+              linear-gradient(var(--line), var(--line)) left bottom / 1px var(--draw) no-repeat, var(--ground);
+  background-origin: border-box;
+}
+html.motion .track__links { border-left-color: transparent; background: linear-gradient(rgba(201, 151, 63, .4), rgba(201, 151, 63, .4)) left top / 1px var(--draw) no-repeat; background-origin: border-box; }
