@@ -98,3 +98,37 @@ window.onSpotifyIframeApiReady = function (IFrameAPI) {
     });
   });
 };
+
+// Hero: layered scroll. As the visitor scrolls down, the photo drifts out more slowly than
+// the page (and eases in a little), the stage lights drift at a different speed, and the
+// logo sinks slightly while fading out. The corner mandalas slide in as the hero leaves. Skipped for visitors who ask for reduced motion.
+(function () {
+  var hero = document.querySelector('.hero');
+  if (!hero || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  var bg = hero.querySelector('.hero__bg');
+  var lights = hero.querySelector('.hero__lights');
+  var inner = hero.querySelector('.hero__inner');
+  var corners = document.querySelector('.page-corners');
+  var ticking = false;
+
+  function update() {
+    ticking = false;
+    var h = hero.offsetHeight;
+    var y = Math.min(Math.max(window.scrollY - hero.offsetTop, 0), h);
+    var p = y / h;
+    if (bg) bg.style.transform = 'translate3d(0,' + (y * 0.45) + 'px,0) scale(' + (1 + p * 0.08) + ')';
+    if (lights) lights.style.transform = 'translate3d(0,' + (y * 0.2) + 'px,0)';
+    if (inner) {
+      inner.style.transform = 'translate3d(0,' + (y * 0.3) + 'px,0) scale(' + (1 - p * 0.06) + ')';
+      inner.style.opacity = Math.max(0, 1 - p * 1.7).toFixed(3);
+    }
+    // Corner mandalas stay hidden over the hero and slide in from the corners as it leaves.
+    if (corners) corners.style.setProperty('--reveal', Math.min(1, Math.max(0, (p - 0.35) / 0.6)).toFixed(3));
+  }
+
+  window.addEventListener('scroll', function () {
+    if (!ticking) { ticking = true; window.requestAnimationFrame(update); }
+  }, { passive: true });
+  window.addEventListener('resize', update);
+  update();
+})();

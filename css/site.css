@@ -233,15 +233,25 @@ dialog.highlights::backdrop { background: rgba(0, 0, 0, .8); }
 }
 
 /* Mandala quarters fixed in the corners of the window */
-.page-corners { position: fixed; inset: 0; z-index: 10; pointer-events: none; }
+/* --reveal (0 to 1) is set by the hero scroll effect: hidden over the hero, in place after it.
+   Without JavaScript, or with reduced motion, they simply show. */
+.page-corners { --reveal: 1; --out: calc((1 - var(--reveal)) * 45%); position: fixed; inset: 0; z-index: 10; pointer-events: none; opacity: var(--reveal); }
 .page-corner { position: absolute; width: clamp(120px, 17vw, 280px); height: auto; opacity: .22; mix-blend-mode: screen; }
-.page-corner.tl { top: 0; left: 0; }
-.page-corner.tr { top: 0; right: 0; transform: scaleX(-1); }
-.page-corner.bl { bottom: 0; left: 0; transform: scaleY(-1); }
-.page-corner.br { bottom: 0; right: 0; transform: scale(-1, -1); }
+.page-corner.tl { top: 0; left: 0; transform: translate(calc(-1 * var(--out)), calc(-1 * var(--out))); }
+.page-corner.tr { top: 0; right: 0; transform: translate(var(--out), calc(-1 * var(--out))) scaleX(-1); }
+.page-corner.bl { bottom: 0; left: 0; transform: translate(calc(-1 * var(--out)), var(--out)) scaleY(-1); }
+.page-corner.br { bottom: 0; right: 0; transform: translate(var(--out), var(--out)) scale(-1, -1); }
 
 /* Portrait screens: the logo fills the width, so put Ragav's face in the space above it */
 @media (max-aspect-ratio: 1/1) {
   .hero__bg { background-size: cover; background-position: 36% 0%; -webkit-mask-image: none; mask-image: none; }
   .hero__lights { display: none; }
 }
+
+/* Layers moved by the hero scroll effect in site.js */
+.hero__bg, .hero__lights, .hero__inner { will-change: transform; }
+
+/* Brass corner frames around the videos, the show list and the contacts */
+.frame--videos { padding: clamp(28px, 4vw, 48px); }
+.frame--shows { max-width: 840px; margin: 0 auto; padding: clamp(28px, 4vw, 40px); }
+.frame--contacts { display: flex; flex-direction: column; align-items: center; gap: 12px; padding: 44px clamp(48px, 8vw, 96px); }
