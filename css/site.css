@@ -140,6 +140,10 @@ a:hover, a:focus-visible { color: var(--brass); }
 .track__player iframe:hover, .track.is-playing .track__player iframe { border-color: var(--brass); }
 .track.is-playing .track__n { color: var(--bone); }
 .track__fallback { font-family: var(--display); font-size: 26px; }
+.track__links { flex: none; display: flex; align-items: center; gap: 12px; }
+.track__links a { display: block; width: 24px; height: 24px; color: var(--ash); transition: color .2s; }
+.track__links a:hover, .track__links a:focus-visible { color: var(--brass); }
+.track__links svg { width: 100%; height: 100%; display: block; }
 .available { margin-top: 48px; padding: 40px 24px; border: 1px solid var(--line); display: flex; flex-direction: column; align-items: center; gap: 20px; text-align: center; }
 .available__label { font-family: var(--display); font-size: 24px; }
 .available__links { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px 32px; font-size: 13px; letter-spacing: .14em; text-transform: uppercase; }
@@ -219,6 +223,8 @@ dialog.highlights::backdrop { background: rgba(0, 0, 0, .8); }
   .nav-links { justify-content: center; gap: 6px 18px; }
   .track { padding: 6px 12px; gap: 10px; }
   .track__n { flex-basis: 20px; }
+  .track__links { flex-direction: column; gap: 8px; }
+  .track__links a { width: 20px; height: 20px; }
   .show { gap: 4px 20px; }
   .show__venue { flex-basis: calc(100% - 92px); }
   .show__city { flex-basis: auto; margin-left: 92px; }
