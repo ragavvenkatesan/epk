@@ -205,6 +205,7 @@ dialog.highlights::backdrop { background: rgba(0, 0, 0, .8); }
 .contacts .section-head { margin-bottom: 16px; }
 .contacts__label { font-family: var(--mono); font-size: 11px; letter-spacing: .25em; text-transform: uppercase; color: var(--brass); }
 .contacts__link { font-family: var(--display); font-size: clamp(26px, 3.4vw, 36px); }
+.contacts__label--gap { margin-top: 20px; }
 
 /* Footer */
 .site-footer { border-top: 1px solid var(--line-soft); }
