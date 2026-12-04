@@ -9,19 +9,21 @@
   var current = null;
   function markActive() {
     var el = document.activeElement;
-    if (el && el.tagName === 'IFRAME' && el.parentNode.classList.contains('yt')) {
-      el.parentNode.classList.add('is-playing');
+    var inSong = el && el.tagName === 'IFRAME' && el.classList.contains('track__alt');
+    if (el && el.tagName === 'IFRAME' && (inSong || el.parentNode.classList.contains('yt'))) {
+      if (!inSong) el.parentNode.classList.add('is-playing');
       // Only one thing plays at a time: a newly clicked video pauses the others and any song.
       if (el !== current) {
         current = el;
         pauseVideos(el);
+        stopApple(el);
         if (window.pauseSongs) window.pauseSongs();
       }
     }
   }
   // Players are embedded with enablejsapi=1, so they accept commands by message.
   function pauseVideos(except) {
-    document.querySelectorAll('.yt iframe[src]').forEach(function (f) {
+    document.querySelectorAll('.yt iframe[src], iframe.track__alt[data-kind="yt"]').forEach(function (f) {
       if (f !== except && f.contentWindow) {
         f.contentWindow.postMessage('{"event":"command","func":"pauseVideo","args":""}', '*');
       }
@@ -29,6 +31,13 @@
     if (!except) current = null;
   }
   window.pauseVideos = pauseVideos;
+  // Apple's player takes no commands, so reloading it is the way to stop it.
+  function stopApple(except) {
+    document.querySelectorAll('iframe.track__alt[data-kind="apple"]').forEach(function (f) {
+      if (f !== except) f.src = f.src;
+    });
+  }
+  window.stopApple = stopApple;
   window.addEventListener('blur', function () {
     setTimeout(markActive, 0);
     if (!watch) watch = setInterval(markActive, 250);
@@ -68,8 +77,11 @@
 // play button directly, so a song starts on the first click. Starting one song pauses any other
 // song and any video; starting a video pauses any song.
 // Without JavaScript (or if Spotify's player fails to load) each row is a link to the song on Spotify.
+// On phones there are no players at all: each song is its title, date and service links.
+window.songLinksOnly = window.matchMedia('(max-width: 700px)').matches;
 window.onSpotifyIframeApiReady = function (IFrameAPI) {
   var players = [];
+  if (window.songLinksOnly) return;
   window.pauseSongs = function () {
     players.forEach(function (p) { if (p.playing) p.controller.pause(); });
   };
@@ -83,6 +95,7 @@ window.onSpotifyIframeApiReady = function (IFrameAPI) {
     IFrameAPI.createController(target, { uri: slot.dataset.uri, width: '100%', height: 80, theme: 'dark' }, function (controller) {
       var entry = { controller: controller, playing: false };
       players.push(entry);
+      slot.spotify = entry;
 
       controller.addListener('playback_update', function (e) {
         var playing = !e.data.isPaused;
@@ -91,6 +104,7 @@ window.onSpotifyIframeApiReady = function (IFrameAPI) {
             if (other !== entry && other.playing) other.controller.pause();
           });
           if (window.pauseVideos) window.pauseVideos(null);
+          if (window.stopApple) window.stopApple(null);
         }
         entry.playing = playing;
         row.classList.toggle('is-playing', playing);
@@ -98,6 +112,45 @@ window.onSpotifyIframeApiReady = function (IFrameAPI) {
     });
   });
 };
+
+// Songs: the Spotify, YouTube Music and Apple Music logos beside each song switch that row's
+// player to that service (on phones they are plain links). Leaving YouTube or Apple removes
+// that player, which stops it.
+(function () {
+  if (window.songLinksOnly) return;
+  document.querySelectorAll('.track__links a[data-service]').forEach(function (a) {
+    a.addEventListener('click', function (e) {
+      e.preventDefault();
+      var row = a.closest('.track');
+      var slot = row.querySelector('.track__player');
+      var service = a.dataset.service;
+      row.querySelectorAll('.track__links a').forEach(function (b) { b.classList.toggle('is-active', b === a); });
+      var old = slot.querySelector('.track__alt');
+      if (old) old.remove();
+      if (service === 'spotify') { slot.classList.remove('is-alt'); return; }
+      if (slot.spotify && slot.spotify.playing) slot.spotify.controller.pause();
+      var f = document.createElement('iframe');
+      f.className = 'track__alt';
+      f.dataset.kind = service;
+      f.title = row.querySelector('.track__links').getAttribute('aria-label').replace(/^Play (.*) on$/, '$1') + ' on ' + a.getAttribute('aria-label');
+      if (service === 'yt') {
+        f.src = 'https://www.youtube-nocookie.com/embed/' + slot.dataset.yt + '?enablejsapi=1&autoplay=1';
+        f.allow = 'autoplay; encrypted-media; picture-in-picture';
+        f.allowFullscreen = true;
+      } else {
+        f.src = 'https://embed.music.apple.com/us/album/' + slot.dataset.apple;
+        f.allow = 'autoplay *; encrypted-media *; clipboard-write';
+        f.setAttribute('sandbox', 'allow-forms allow-popups allow-same-origin allow-scripts allow-storage-access-by-user-activation allow-top-navigation-by-user-activation');
+      }
+      slot.classList.add('is-alt');
+      slot.appendChild(f);
+      // Only one thing plays at a time.
+      if (window.pauseSongs) window.pauseSongs();
+      if (window.pauseVideos) window.pauseVideos(f);
+      if (window.stopApple) window.stopApple(f);
+    });
+  });
+})();
 
 // Hero: layered scroll. As the visitor scrolls down, the photo drifts out more slowly than
 // the page (and eases in a little), the stage lights drift at a different speed, and the
