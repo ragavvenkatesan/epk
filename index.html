@@ -16,7 +16,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="stylesheet"
         href="https://fonts.googleapis.com/css2?family=Grenze+Gotisch:wght@100&family=Cormorant+Infant:ital,wght@0,300;1,300&family=JetBrains+Mono:wght@100&display=swap">
-    <link rel="stylesheet" href="css/site.css?v=16">
+    <link rel="stylesheet" href="css/site.css?v=35">
 
     <link rel="apple-touch-icon" sizes="180x180" href="img/favicons/apple-touch-icon.png">
     <link rel="icon" type="image/png" sizes="32x32" href="img/favicons/favicon-32x32.png">
@@ -28,6 +28,7 @@
 </head>
 
 <body>
+    <div class="page-corners" aria-hidden="true"><img class="page-corner tl" src="img/web/corner-mandala.png" alt="" width="600" height="506"><img class="page-corner tr" src="img/web/corner-mandala.png" alt="" width="600" height="506"><img class="page-corner bl" src="img/web/corner-mandala.png" alt="" width="600" height="506"><img class="page-corner br" src="img/web/corner-mandala.png" alt="" width="600" height="506"></div>
     <!-- Ornament artwork, reused below with <use> -->
     <svg width="0" height="0" style="position:absolute" aria-hidden="true">
         <symbol id="orn-divider" viewBox="0 0 640 48">
@@ -81,28 +82,28 @@
         <!-- Hero -->
         <section id="top" class="hero frame lg">
             <div class="hero__bg" aria-hidden="true"></div>
+            <div class="hero__lights" aria-hidden="true"></div>
             <div class="hero__shade" aria-hidden="true"></div>
             <svg class="corner tl" aria-hidden="true"><use href="#orn-corner" /></svg>
             <svg class="corner tr" aria-hidden="true"><use href="#orn-corner" /></svg>
             <svg class="corner br" aria-hidden="true"><use href="#orn-corner" /></svg>
             <svg class="corner bl" aria-hidden="true"><use href="#orn-corner" /></svg>
             <div class="hero__inner">
-                <h1 class="hero__logo" style="margin:0"><img class="hero__mandala" src="img/web/logo-ornament.png" alt="" aria-hidden="true" width="1000" height="858"><img class="hero__mandala hero__type" src="img/web/logo-type.png" alt="Chirality" width="1000" height="858"></h1>
+                <h1 class="hero__logo" style="margin:0"><img class="hero__mandala" src="img/web/logo-ornament.png?v=2" alt="" aria-hidden="true" width="1000" height="843"><img class="hero__mandala hero__type" src="img/web/logo-type.png?v=3" alt="Chirality" width="1000" height="843"></h1>
                 <svg class="ornament divider" viewBox="0 0 640 48" aria-hidden="true"><use href="#orn-divider" /></svg>
-                <p class="byline"><span>A</span><img src="img/web/ragav-logo.png" alt="Ragav" width="700" height="320"><span>Project</span></p>
+                <img class="hero__by" src="img/web/logo-by.png?v=2" alt="by Ragav" width="800" height="139">
             </div>
         </section>
 
         <!-- About -->
         <section id="about" class="about">
-            <img class="about__watermark" src="img/web/mandala.png" alt="" aria-hidden="true">
             <div class="wrap">
                 <div class="about__photo frame">
                     <div class="about__grid">
                         <img src="img/web/about.jpg" alt="Ragav Venkatesan singing on stage" loading="lazy">
-                        <img src="img/web/live-1.jpg" alt="Ragav Venkatesan playing guitar under stage lights" loading="lazy">
-                        <img src="img/web/live-2.jpg" alt="Ragav Venkatesan playing guitar in green light" loading="lazy">
                         <img src="img/web/live-3.jpg" alt="Ragav Venkatesan singing and playing guitar" loading="lazy">
+                        <img class="is-portrait" src="img/web/about-3.jpg?v=2" alt="Ragav Venkatesan singing and playing guitar at Central Saloon" loading="lazy">
+                        <img class="is-portrait" src="img/web/about-4.jpg" alt="Ragav Venkatesan playing guitar at High Dive" loading="lazy">
                     </div>
                     <svg class="corner tl" aria-hidden="true"><use href="#orn-corner" /></svg>
                     <svg class="corner tr" aria-hidden="true"><use href="#orn-corner" /></svg>
@@ -233,7 +234,6 @@
 
         <!-- Contacts -->
         <section id="contacts" class="contacts">
-            <img class="contacts__watermark" src="img/web/mandala.png" alt="" aria-hidden="true">
             <div class="wrap">
                 <div class="section-head">
                     <h2>Contacts</h2>
@@ -347,7 +347,7 @@
         </div>
     </dialog>
 
-    <script src="js/site.js?v=16"></script>
+    <script src="js/site.js?v=35"></script>
     <script src="https://open.spotify.com/embed/iframe-api/v1" async></script>
 </body>
 
