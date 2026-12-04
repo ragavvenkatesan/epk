@@ -10,7 +10,7 @@
   --bone: #E7E2D8;
   --brass: #C9973F;
   --display: 'Grenze Gotisch', 'Cormorant Garamond', serif;
-  --body: 'Inter', system-ui, sans-serif;
+  --body: 'Cormorant Infant', Georgia, serif;
   --mono: 'JetBrains Mono', ui-monospace, monospace;
   --photo: grayscale(1) contrast(1.15) brightness(.82);
 }
@@ -22,7 +22,7 @@ body {
   background: var(--ground);
   color: var(--bone);
   font-family: var(--body);
-  font-size: 16px;
+  font-size: 18px;
   font-weight: 100;
   line-height: 1.7;
   overflow-x: hidden;
@@ -90,7 +90,7 @@ a:hover, a:focus-visible { color: var(--brass); }
 .about__photo { flex: 1 1 380px; min-width: 0; }
 .about__grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
 .about__grid img { width: 100%; aspect-ratio: 1 / 1; object-fit: cover; filter: var(--photo); }
-.about__text { flex: 1 1 440px; min-width: 0; font-size: 17px; color: var(--text-soft); }
+.about__text { flex: 1 1 440px; min-width: 0; font-size: 20px; color: var(--text-soft); }
 .about__text h2 { margin: 0; font-family: var(--display); font-weight: 100; font-size: clamp(48px, 6vw, 72px); line-height: 1; color: var(--bone); }
 .about__text h3 { margin: 8px 0 20px; font-family: var(--mono); font-weight: 100; font-size: 12px; letter-spacing: .3em; text-transform: uppercase; color: var(--brass); }
 .about__text .divider { width: 260px; margin-bottom: 28px; }
