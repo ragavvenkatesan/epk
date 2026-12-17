@@ -208,3 +208,97 @@ window.onSpotifyIframeApiReady = function (IFrameAPI) {
   }, { rootMargin: '0px 0px -6% 0px' });
   els.forEach(function (el) { io.observe(el); });
 })();
+
+// Gallery: a new order on every visit, each photo chosen to look unlike the two before it
+// (data-s is a tiny 4x4 colour sample of the photo). The strip drifts sideways while it is on
+// screen. Hover, touch, wheel, keyboard focus or the arrows pause it, and it goes back to the start at the end.
+// Visitors who ask for reduced motion get the same strip without the drift.
+(function () {
+  var track = document.querySelector('.gallery__track');
+  if (!track) return;
+  var still = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  var pool = Array.prototype.slice.call(track.children);
+  for (var i = pool.length - 1; i > 0; i--) {
+    var j = Math.floor(Math.random() * (i + 1));
+    var swap = pool[i]; pool[i] = pool[j]; pool[j] = swap;
+  }
+  function difference(a, b) {
+    if (!a || !b) return 999;
+    var sum = 0;
+    for (var k = 0; k < a.dataset.s.length; k++) {
+      sum += Math.abs(parseInt(a.dataset.s[k], 16) - parseInt(b.dataset.s[k], 16));
+    }
+    return sum;
+  }
+  var last = null, beforeLast = null;
+  while (pool.length) {
+    var best = 0, bestScore = -1;
+    for (var c = 0; c < Math.min(pool.length, 14); c++) {
+      var score = Math.min(difference(pool[c], last), difference(pool[c], beforeLast) * 1.25);
+      if (score > bestScore) { bestScore = score; best = c; }
+    }
+    beforeLast = last;
+    last = pool.splice(best, 1)[0];
+    track.appendChild(last);
+  }
+
+  // Load photos a little before they slide into view.
+  if ('IntersectionObserver' in window) {
+    var ahead = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) {
+        if (!e.isIntersecting) return;
+        e.target.loading = 'eager';
+        ahead.unobserve(e.target);
+      });
+    }, { root: track, rootMargin: '0px 1600px' });
+    var near = new IntersectionObserver(function (entries) {
+      if (!entries[0].isIntersecting) return;
+      near.disconnect();
+      track.querySelectorAll('img').forEach(function (img) { ahead.observe(img); });
+    }, { rootMargin: '800px 0px' });
+    near.observe(track);
+  }
+
+  var holdUntil = 0, hover = false;
+  function hold(ms) { holdUntil = performance.now() + ms; }
+  document.querySelectorAll('.gallery__btns button').forEach(function (b) {
+    b.addEventListener('click', function () {
+      hold(5000);
+      track.scrollBy({ left: b.dataset.dir * track.clientWidth * 0.8, behavior: still ? 'auto' : 'smooth' });
+    });
+  });
+  if (still || !('IntersectionObserver' in window)) return;
+
+  var raf = 0, lastTime = 0, pos = 0;
+  var speed = window.innerWidth < 700 ? 34 : 48; // pixels per second
+  track.addEventListener('pointerenter', function (e) { if (e.pointerType === 'mouse') hover = true; });
+  track.addEventListener('pointerleave', function () { hover = false; hold(1200); });
+  ['pointerdown', 'touchstart', 'touchmove', 'wheel', 'keydown'].forEach(function (type) {
+    track.addEventListener(type, function () { hold(3500); }, { passive: true });
+  });
+  function step(now) {
+    var dt = Math.min(now - lastTime, 100) / 1000;
+    lastTime = now;
+    if (hover || now < holdUntil || track.matches(':focus-visible')) {
+      pos = track.scrollLeft;
+    } else {
+      pos += speed * dt;
+      track.scrollLeft = pos;
+      if (pos >= track.scrollWidth - track.clientWidth - 1) {
+        hold(2500);
+        track.scrollTo({ left: 0, behavior: 'smooth' });
+      }
+    }
+    raf = window.requestAnimationFrame(step);
+  }
+  new IntersectionObserver(function (entries) {
+    var seen = entries[entries.length - 1].isIntersecting;
+    window.cancelAnimationFrame(raf);
+    if (seen) {
+      pos = track.scrollLeft;
+      lastTime = performance.now();
+      raf = window.requestAnimationFrame(step);
+    }
+  }, { threshold: 0.25 }).observe(track);
+})();

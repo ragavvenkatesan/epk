@@ -206,6 +206,25 @@ dialog.highlights::backdrop { background: rgba(0, 0, 0, .8); }
 .video { display: flex; flex-direction: column; gap: 16px; }
 .video__title { margin: 0; font-family: var(--display); font-size: 30px; font-weight: 100; line-height: 1.1; text-align: center; }
 
+/* Gallery: one long strip that drifts sideways (see site.js). Photos keep their stage colours;
+   the ones marked "bw" get the same black-and-white look as the rest of the site. */
+.gallery .wrap { max-width: 1480px; padding-top: 0; }
+.frame--gallery { padding: clamp(20px, 3vw, 40px); }
+.gallery__track {
+  display: flex; gap: 12px; overflow-x: auto; scrollbar-width: none;
+  -webkit-mask-image: linear-gradient(90deg, transparent, #000 4%, #000 96%, transparent);
+          mask-image: linear-gradient(90deg, transparent, #000 4%, #000 96%, transparent);
+}
+.gallery__track::-webkit-scrollbar { display: none; }
+.gallery__track img { flex: none; height: clamp(300px, 36vw, 480px); width: auto; max-width: none; background: var(--basalt); }
+.gallery__track img.bw { filter: var(--photo); }
+.gallery__btns { display: flex; justify-content: center; gap: 16px; margin-top: 24px; }
+.gallery__btns button {
+  width: 48px; height: 48px; border: 1px solid var(--brass); border-radius: 50%; background: none; color: var(--brass);
+  font-family: var(--mono); font-size: 18px; cursor: pointer; transition: background .2s, color .2s;
+}
+.gallery__btns button:hover { background: var(--brass); color: var(--ground); }
+
 /* Contacts */
 .contacts { position: relative; overflow: hidden; }
 .contacts .wrap { position: relative; display: flex; flex-direction: column; align-items: center; gap: 12px; text-align: center; }
